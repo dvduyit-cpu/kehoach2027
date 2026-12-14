@@ -1,288 +1,730 @@
-<!doctype html>
-<html lang="vi">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Báo cáo Kế hoạch nhiệm vụ 2027 | E-Sky</title>
+<!DOCTYPE html>
+<html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kế hoạch Triển khai Nhiệm vụ Năm 2027 - E-Sky BDU Cà Mau</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <style>
-    :root{
-      --bg:#eef5fb;
-      --bg-soft:#f7fbff;
-      --surface:#ffffff;
-      --surface-2:#f6fbff;
-      --text:#1f3144;
-      --muted:#617487;
-      --border:#dbe7f1;
-      --primary:#0e7490;
-      --primary-2:#2563eb;
-      --accent:#f59e0b;
-      --group:#e0f2fe;
-      --group-text:#0f4c81;
-      --shadow:0 12px 30px rgba(17,58,94,.10);
-      --radius:18px;
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Be Vietnam Pro', sans-serif;
+      color: #1C1917;
+      background-color: #FFF7ED;
+      overflow-x: hidden;
     }
-    *{box-sizing:border-box}
-    html{scroll-behavior:smooth}
-    body{margin:0;font:15px/1.65 "Segoe UI",Arial,sans-serif;color:var(--text);background:linear-gradient(180deg,#e9f4fb 0%,#f5f9fd 200px,#f8fbfd 100%);text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
-    .page{max-width:1600px;margin:0 auto;padding:20px}
-    .hero{position:relative;overflow:hidden;background:linear-gradient(135deg,#0f5f83 0%,#1d4ed8 55%,#2db0c4 100%);color:#fff;border-radius:28px;padding:34px 34px 28px;box-shadow:var(--shadow)}
-    .hero:before,.hero:after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.10)}
-    .hero:before{width:280px;height:280px;top:-110px;right:-80px}
-    .hero:after{width:180px;height:180px;bottom:-80px;right:180px}
-    .hero-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;position:relative;z-index:1}
-    .eyebrow{font-size:13px;letter-spacing:.08em;text-transform:uppercase;opacity:.92;font-weight:700}
-    h1{font-size:clamp(28px,4vw,42px);line-height:1.28;margin:10px 0 12px;padding-bottom:.08em;overflow:visible}
-    .hero p{margin:0 0 8px;max-width:980px;color:rgba(255,255,255,.92)}
-    .hero-meta{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
-    .chip{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:999px;background:rgba(255,255,255,.16);backdrop-filter:blur(6px);font-weight:600}
-    .badge-panel{min-width:260px;display:grid;gap:12px;align-content:start}
-    .badge{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(6px);padding:14px 16px;border-radius:18px}
-    .badge b{display:block;font-size:26px;line-height:1.22;margin-top:4px;padding-bottom:.08em;overflow:visible}
-
-    .grid{display:grid;gap:18px;margin-top:20px}
-    .stats{grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
-    .card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow)}
-    .stat{padding:20px;position:relative;overflow:hidden}
-    .stat:before{content:"";position:absolute;inset:auto -24px -24px auto;width:86px;height:86px;border-radius:22px;transform:rotate(25deg);background:linear-gradient(180deg,rgba(37,99,235,.08),rgba(14,116,144,.13))}
-    .stat .label{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:700;margin-bottom:10px}
-    .stat .value{display:block;font-size:30px;line-height:1.18;font-weight:800;color:#123e67;margin-bottom:6px;padding-bottom:.06em;overflow:visible}
-    .stat .desc{color:var(--muted);font-size:14px;max-width:95%}
-
-    .section{padding:22px}
-    .section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;margin-bottom:14px}
-    .section h2{margin:0;font-size:22px;color:#173b5d}
-    .sub{color:var(--muted);font-size:14px}
-    .double{display:grid;grid-template-columns:1.2fr .9fr;gap:18px}
-    .bars{display:grid;gap:12px}
-    .metric{padding:14px 16px;border:1px solid #e6eef5;border-radius:16px;background:linear-gradient(180deg,#fff,#f8fbff)}
-    .metric .top{display:flex;justify-content:space-between;gap:10px;margin-bottom:8px;align-items:flex-start}
-    .metric .name{font-weight:700;color:#23415d}
-    .metric .num{font-weight:800;color:#0f4c81;white-space:nowrap}
-    .bar{height:10px;background:#e6f0f7;border-radius:999px;overflow:hidden}
-    .bar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#2dd4bf,#2563eb)}
-    .note{padding:18px;border-left:6px solid var(--accent);background:linear-gradient(180deg,#fff9eb,#fffef8);color:#5b4a1b}
-    .note b{color:#8a5b00}
-
-    .toolbar{position:sticky;top:12px;z-index:20;padding:16px;border:1px solid var(--border);border-radius:18px;background:rgba(255,255,255,.88);backdrop-filter:blur(10px);box-shadow:0 12px 24px rgba(15,76,129,.08);margin-bottom:14px}
-    .toolbar-grid{display:grid;grid-template-columns:1.2fr .7fr .7fr auto auto auto;gap:10px}
-    input,select,button{font:inherit;border-radius:12px;border:1px solid #ccdae7;padding:12px 14px;outline:none;transition:.2s ease}
-    input:focus,select:focus{border-color:#60a5fa;box-shadow:0 0 0 4px rgba(96,165,250,.16)}
-    button{cursor:pointer;font-weight:700}
-    .btn-primary{background:linear-gradient(135deg,#0f766e,#2563eb);border-color:transparent;color:#fff}
-    .btn-secondary{background:#fff;color:#1f496f}
-    .btn-secondary:hover,.btn-primary:hover{transform:translateY(-1px);box-shadow:0 8px 18px rgba(37,99,235,.15)}
-    .count{margin:10px 2px 0;color:var(--muted);font-weight:600}
-
-    .table-wrap{overflow:auto;border:1px solid var(--border);border-radius:18px;background:#fff;box-shadow:var(--shadow)}
-    table{width:100%;border-collapse:separate;border-spacing:0;min-width:1180px;table-layout:fixed}
-    thead th{position:sticky;top:0;z-index:5;background:linear-gradient(180deg,#184f79,#0f6b8d);color:#fff;font-size:14px;text-align:left;padding:14px 12px;border-right:1px solid rgba(255,255,255,.15)}
-    tbody tr:nth-child(even):not(.group) td{background:#fcfeff}
-    td{vertical-align:top;padding:14px 12px;border-bottom:1px solid #e9f0f6;border-right:1px solid #edf3f8;overflow-wrap:anywhere}
-    th:nth-child(1){width:18%} th:nth-child(2){width:26%} th:nth-child(3){width:24%} th:nth-child(4){width:15%} th:nth-child(5){width:17%}
-    .group td{background:linear-gradient(90deg,#dff3ff,#f4fbff)!important;color:var(--group-text);font-weight:800;font-size:15px;padding:12px 14px;border-bottom:1px solid #cae7fb}
-    .task{font-weight:800;color:#15466d}
-    .kpi{background:#f8fcff}
-    .line{margin:0 0 7px;white-space:pre-wrap}
-    .line:last-child{margin:0}
-    details{margin-top:8px;padding-top:4px}
-    summary{cursor:pointer;font-weight:700;color:#0f6b8d}
-
-    .proposal-list{display:grid;gap:14px}
-    .proposal{padding:16px 18px;border-radius:16px;background:linear-gradient(180deg,#fff,#f8fbff);border:1px solid #e5edf5}
-
-    footer{padding:26px 6px 10px;color:var(--muted);font-size:13px}
-    .print-tip{font-size:12px;color:var(--muted)}
-
-    @media (max-width:1150px){
-      .double{grid-template-columns:1fr}
-      .toolbar-grid{grid-template-columns:1fr 1fr 1fr}
+    /* Chế độ xem Web / Trình chiếu */
+    .presentation-stage {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px 88px 16px;
     }
-    @media (max-width:780px){
-      .page{padding:12px}
-      .hero{padding:22px 18px}
-      .badge-panel{grid-template-columns:1fr 1fr}
-      .toolbar{position:static}
-      .toolbar-grid{grid-template-columns:1fr}
-      .table-wrap{overflow:visible;border:none;box-shadow:none;background:none}
-      table,tbody,tr,td{display:block;width:100%;min-width:0}
-      thead{display:none}
-      tr:not(.group){margin:0 0 14px;background:#fff;border:1px solid var(--border);border-radius:16px;overflow:hidden;box-shadow:var(--shadow)}
-      td{border-right:0;padding:11px 14px}
-      td[data-label]::before{content:attr(data-label);display:block;font-size:12px;font-weight:800;text-transform:uppercase;color:var(--muted);margin-bottom:6px;letter-spacing:.04em}
-      .group td{border-radius:14px;margin-bottom:10px}
-      .badge-panel{min-width:100%}
+    .slide-wrapper {
+      width: 100%;
+      max-width: 1280px;
+      aspect-ratio: 16 / 9;
+      position: relative;
+      box-shadow: 0 25px 50px -12px rgba(154, 52, 18, 0.18);
+      border-radius: 20px;
+      overflow: hidden;
+      background: #FFFFFF;
+      border: 1px solid #FED7AA;
     }
-    @media print{
-      @page{size:A4 landscape;margin:9mm}
-      body{background:#fff;font-size:10px}
-      .page{max-width:none;padding:0}
-      .hero{background:#fff !important;color:#183b5d;padding:0;box-shadow:none;border:0}
-      .hero:before,.hero:after,.toolbar,.print-tip{display:none !important}
-      .chip,.badge{background:#fff;border:1px solid #d5e2ee;color:#183b5d}
-      .grid,.double{gap:10px}
-      .card{box-shadow:none;break-inside:avoid}
-      .section{padding:12px}
-      .table-wrap{border:1px solid #d8e4ee;box-shadow:none}
-      table{min-width:0}
-      thead th{position:static;background:#eaf3f8 !important;color:#183b5d}
-      td,th{padding:7px 8px}
-      details summary{display:none}
-      details{display:block}
-      .line{margin-bottom:4px}
-      footer{padding-top:12px}
+    .slide-container {
+      width: 1280px;
+      height: 720px;
+      transform-origin: top left;
+      position: absolute;
+      top: 0;
+      left: 0;
+      display: none;
+      box-sizing: border-box;
+      overflow: hidden;
     }
-  
-/* Full HD report layout */
-.nav{display:flex;gap:12px;flex-wrap:wrap;margin:14px 0}.nav a{background:#fff;border:1px solid var(--border);padding:8px 18px;border-radius:10px;text-decoration:none;color:#14567a;font-weight:700}.nav a:hover{background:#e0f2fe}
-.page{max-width:1920px;padding:20px 28px}.hero{padding:24px 30px 30px}.hero-top{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(250px,310px);align-items:center;column-gap:20px}.hero h1{font-size:clamp(24px,1.82vw,34px);max-width:none;line-height:1.34;padding-bottom:.12em;margin-bottom:10px;overflow:visible;word-break:keep-all}.hero p{max-width:none}.hero-meta{margin-top:10px}.chip{padding:6px 12px}.badge-panel{grid-template-columns:1fr;gap:8px}.badge{padding:10px 14px}.badge b{font-size:26px;line-height:1.22;padding-bottom:.08em}.stats{margin:14px 0;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.stat{padding:15px 18px}.stat .value{font-size:32px;line-height:1.18;padding-bottom:.06em}.double{grid-template-columns:1.5fr 1fr;gap:16px;margin-bottom:16px}.section{padding:20px;margin-bottom:16px}.double .section{margin:0}.double #revenue{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.double #quarters{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.metric{padding:11px 13px}.metric .top{min-height:48px;align-items:center}.metric .name{font-size:15px}.toolbar{position:static;padding:12px}.toolbar-grid{grid-template-columns:minmax(180px,1.2fr) minmax(180px,1fr) minmax(150px,.8fr) repeat(4,auto)}.toolbar-grid>*{min-width:0;max-width:100%}.table-wrap{max-height:none;overflow-x:auto}table{min-width:1200px}th:nth-child(1){width:15%}th:nth-child(2){width:25%}th:nth-child(3){width:29%}th:nth-child(4){width:13%}th:nth-child(5){width:18%}td{font-size:15px;line-height:1.55;padding:13px 14px}.group td{font-size:16px}.line{margin-bottom:8px}.note{margin:0 0 16px}.note summary{color:#825500}.proposal{font-size:16px}#tasks,#finance,#recommendations{scroll-margin-top:12px}
-@media(min-width:1600px){body{font-size:16px}.page{padding:22px 32px}.hero h1{font-size:39px}td{font-size:16px}thead th{font-size:16px}.section h2{font-size:25px}.stat .desc{font-size:15px}}
-@media(max-width:1300px){.toolbar-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.double{grid-template-columns:1fr 1fr}}
-@media(max-width:900px){.page{padding:12px}.hero-top{grid-template-columns:1fr}.badge-panel{grid-template-columns:1fr 1fr}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.double{grid-template-columns:1fr}.toolbar-grid{grid-template-columns:1fr 1fr}.hero h1{font-size:28px;line-height:1.28}}
-@media(max-width:780px){.table-wrap{overflow:visible}table{min-width:0}.toolbar-grid{grid-template-columns:1fr}.double #revenue,.double #quarters{grid-template-columns:1fr}.section{padding:12px}.hero h1{font-size:26px}.badge-panel{min-width:0}.stat .desc{font-size:13px}.nav{gap:6px}.nav a{padding:6px 9px;font-size:13px}}
-@media print{.nav{display:none}.hero-top{display:block}.hero p{color:#183b5d}.badge-panel{display:none}.hero h1{font-size:22px}.page{padding:0}.section{padding:8px}.card.section:has(.table-wrap){break-inside:auto}.table-wrap{overflow:visible}table{min-width:0}td,thead th{font-size:9px;padding:5px;line-height:1.35}.group td{font-size:10px}tr{break-inside:avoid}.stats{gap:6px}.stat{padding:6px}.stat .value{font-size:18px}.double{grid-template-columns:1.5fr 1fr}.metric .top{min-height:0}.metric .name,.metric .num{font-size:10px}.proposal{font-size:10px}}
-</style>
-</head>
+    .slide-container.active {
+      display: flex;
+    }
+    /* Chế độ toàn bộ danh sách (Overview Mode) */
+    body.overview-mode .presentation-stage {
+      padding: 32px 16px 96px 16px;
+      gap: 32px;
+    }
+    body.overview-mode .slide-wrapper {
+      margin-bottom: 28px;
+    }
+    body.overview-mode .slide-container {
+      display: flex !important;
+    }
+    [contenteditable="true"]:focus {
+      outline: 2px dashed #EA580C;
+      outline-offset: 4px;
+      border-radius: 4px;
+    }
+  </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.fixed{position:fixed}.bottom-4{bottom:1rem}.left-1\/2{left:50%}.z-50{z-index:50}.mr-2{margin-right:0.5rem}.flex{display:flex}.hidden{display:none}.h-5{height:1.25rem}.w-px{width:1px}.-translate-x-1\/2{--tw-translate-x:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.items-center{align-items:center}.justify-center{justify-content:center}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-3{gap:0.75rem}.rounded-full{border-radius:9999px}.border{border-width:1px}.border-orange-500\/30{border-color:rgb(249 115 22 / 0.3)}.bg-orange-600{--tw-bg-opacity:1;background-color:rgb(234 88 12 / var(--tw-bg-opacity, 1))}.bg-stone-700{--tw-bg-opacity:1;background-color:rgb(68 64 60 / var(--tw-bg-opacity, 1))}.bg-stone-800{--tw-bg-opacity:1;background-color:rgb(41 37 36 / var(--tw-bg-opacity, 1))}.bg-stone-900\/95{background-color:rgb(28 25 23 / 0.95)}.p-2{padding:0.5rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-medium{font-weight:500}.font-semibold{font-weight:600}.text-orange-400{--tw-text-opacity:1;color:rgb(251 146 60 / var(--tw-text-opacity, 1))}.text-stone-400{--tw-text-opacity:1;color:rgb(168 162 158 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.hover\:bg-orange-500:hover{--tw-bg-opacity:1;background-color:rgb(249 115 22 / var(--tw-bg-opacity, 1))}.hover\:bg-orange-600:hover{--tw-bg-opacity:1;background-color:rgb(234 88 12 / var(--tw-bg-opacity, 1))}@media (min-width: 640px){.sm\:inline{display:inline}.sm\:gap-5{gap:1.25rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}}</style><style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.fixed{position:fixed}.bottom-4{bottom:1rem}.left-1\/2{left:50%}.z-50{z-index:50}.mr-2{margin-right:0.5rem}.flex{display:flex}.hidden{display:none}.h-5{height:1.25rem}.w-px{width:1px}.-translate-x-1\/2{--tw-translate-x:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.items-center{align-items:center}.justify-center{justify-content:center}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-3{gap:0.75rem}.rounded-full{border-radius:9999px}.border{border-width:1px}.border-orange-500\/30{border-color:rgb(249 115 22 / 0.3)}.bg-orange-600{--tw-bg-opacity:1;background-color:rgb(234 88 12 / var(--tw-bg-opacity, 1))}.bg-stone-700{--tw-bg-opacity:1;background-color:rgb(68 64 60 / var(--tw-bg-opacity, 1))}.bg-stone-800{--tw-bg-opacity:1;background-color:rgb(41 37 36 / var(--tw-bg-opacity, 1))}.bg-stone-900\/95{background-color:rgb(28 25 23 / 0.95)}.p-2{padding:0.5rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-medium{font-weight:500}.font-semibold{font-weight:600}.text-orange-400{--tw-text-opacity:1;color:rgb(251 146 60 / var(--tw-text-opacity, 1))}.text-stone-400{--tw-text-opacity:1;color:rgb(168 162 158 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.hover\:bg-orange-500:hover{--tw-bg-opacity:1;background-color:rgb(249 115 22 / var(--tw-bg-opacity, 1))}.hover\:bg-orange-600:hover{--tw-bg-opacity:1;background-color:rgb(234 88 12 / var(--tw-bg-opacity, 1))}@media (min-width: 640px){.sm\:inline{display:inline}.sm\:gap-5{gap:1.25rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}}</style></head>
 <body>
-  <div class="page">
-    <header class="hero">
-      <div class="hero-top">
-        <div>
-          <div class="eyebrow">Phân hiệu Trường Đại học Bình Dương tại Cà Mau · Trung tâm Ngoại ngữ và Tin học</div>
-          <h1>Báo cáo tổng hợp kế hoạch triển khai thực hiện nhiệm vụ năm 2027</h1>
-          <p>Kế hoạch ngày 10/12/2026 · Trung tâm Ngoại ngữ và Tin học (E-Sky)</p>
-          
-        </div>
-        <div class="badge-panel">
-          <div class="badge"><span>Doanh thu mục tiêu</span><b>1,8 tỷ đồng</b><small>Tăng 12,5% so với năm 2026</small></div>
-          <div class="badge"><span>Tuyển sinh toàn Trung tâm</span><b>≥ 450 lượt</b><small>Lượt đăng ký có đóng học phí</small></div>
-        </div>
-      </div>
-    </header>
-<nav class="nav"><a href="#">Tổng quan</a><a href="#finance">Doanh thu</a><a href="#tasks">24 nhiệm vụ</a><a href="#recommendations">Kiến nghị</a></nav>
 
-    <section class="grid stats">
-      <div class="card stat"><span class="label">Nhóm nhiệm vụ</span><span class="value">07</span><div class="desc">Gồm quản trị, đào tạo, khảo thí, thị trường, tuyển sinh, ngoại khóa và chuyển đổi số.</div></div>
-      <div class="card stat"><span class="label">Tổng nhiệm vụ</span><span class="value">24</span><div class="desc">Được trình bày đầy đủ theo KPI, giải pháp, thời gian và phân công.</div></div>
-      <div class="card stat"><span class="label">Tái đăng ký</span><span class="value">≥ 70%</span><div class="desc">Trong nhóm học viên đủ điều kiện tái đăng ký.</div></div>
-      <div class="card stat"><span class="label">Hoạt động ngoại khóa</span><span class="value">18</span><div class="desc">Bao gồm chăm sóc học viên, cuộc thi, workshop và trải nghiệm cộng đồng.</div></div>
-    </section>
+  <main class="presentation-stage" id="stage">
+    <!-- SLIDE 1: BÌA TRÌNH BÀY CAO CẤP (CAM ĐẬM & ÁNH SÁNG HIỆN ĐẠI) -->
+    <div class="slide-wrapper" style="display: block;">
+      <div class="slide-container active" id="slide1" style="width: 1280px; height: 720px; padding: 56px 68px; background: linear-gradient(125deg, rgb(39, 9, 2) 0%, rgb(88, 24, 8) 42%, rgb(154, 52, 18) 82%, rgb(194, 65, 12) 100%); flex-direction: column; justify-content: space-between; position: relative; transform: scale(0.998437);">
+        <!-- Họa tiết trang trí hình học & ánh sáng -->
+        <div style="position:absolute;inset:0;background-image:radial-gradient(rgba(253,186,116,0.12) 1px, transparent 1px);background-size:28px 28px;pointer-events:none;"></div>
+        <div style="position:absolute;right:-60px;top:-80px;width:540px;height:540px;border-radius:50%;background:radial-gradient(circle, rgba(249,115,22,0.34) 0%, transparent 68%);pointer-events:none;"></div>
+        <div style="position:absolute;right:140px;bottom:-140px;width:440px;height:440px;border-radius:50%;background:radial-gradient(circle, rgba(245,158,11,0.22) 0%, transparent 70%);pointer-events:none;"></div>
+        <div style="position:absolute;right:48px;top:48px;width:360px;height:360px;border:1px solid rgba(254,215,170,0.14);border-radius:50%;pointer-events:none;"></div>
 
-    <section class="double" id="finance">
-      <div class="card section">
-        <div class="section-head">
-          <div>
-            <h2>Cơ cấu doanh thu năm 2027</h2>
-            <div class="sub">Đơn vị: triệu đồng · Theo mục tiêu doanh thu tổng 1,8 tỷ đồng</div>
+        <!-- Phần đầu: Huy hiệu Phân hiệu & Trung tâm -->
+        <div style="position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;">
+          <div style="display:inline-flex;align-items:center;gap:14px;background:rgba(255,255,255,0.08);backdrop-filter:blur(10px);border:1px solid rgba(253,186,116,0.28);padding:10px 20px;border-radius:999px;">
+            <span style="width:10px;height:10px;border-radius:50%;background:#FB923C;box-shadow:0 0 12px #FB923C;"></span>
+            <p contenteditable="true" style="font-size:13px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:#FFEDD5;margin:0;">
+              PHÂN HIỆU TRƯỜNG ĐẠI HỌC BÌNH DƯƠNG TẠI CÀ MAU
+            <div>TRUNG TÂM NGOẠI NGỮ VÀ TIN HỌC E-SKY</div></p>
           </div>
-          <div class="print-tip">Thanh màu đậm thể hiện tỷ trọng tương đối giữa các nguồn thu</div>
-        </div>
-        <div id="revenue" class="bars"></div>
-      </div>
-      <div class="card section">
-        <div class="section-head">
-          <div>
-            <h2>Phân bổ doanh thu theo quý</h2>
-            <div class="sub">Tiến độ giao KPI và theo dõi thực hiện trong năm 2027</div>
+          <div style="background:rgba(234,88,12,0.28);border:1px solid rgba(253,186,116,0.35);padding:8px 18px;border-radius:999px;">
+            <span contenteditable="true" style="font-size:13px;font-weight:700;color:#FDBA74;letter-spacing:0.8px;">
+              SỐ: .../KH-TTNNTH • NĂM HỌC 2027
+            </span>
           </div>
         </div>
-        <div id="quarters" class="bars"></div>
-      </div>
-    </section>
 
-    <section class="card section" id="tasks">
-      <div class="section-head">
-        <div>
-          <h2>Bảng tổng hợp 24 nhiệm vụ năm 2027</h2>
-          <div class="sub">Có thể tìm kiếm nhanh theo nhiệm vụ, KPI, giải pháp, thời gian hoặc nhân sự chủ trì.</div>
+        <!-- Phần giữa: Tiêu đề chính & Thẻ chỉ số điểm nhấn -->
+        <div style="position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:48px;margin:16px 0;">
+          <!-- Cột trái: Tiêu đề lớn -->
+          <div style="flex:1.35;">
+            <div style="display:inline-block;background:linear-gradient(90deg, #F97316, #EA580C);color:#FFFFFF;font-size:14px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;padding:7px 16px;border-radius:8px;margin-bottom:20px;box-shadow:0 6px 18px rgba(234,88,12,0.4);">
+              TRUNG TÂM NGOẠI NGỮ VÀ TIN HỌC E-SKY
+            </div>
+            <h1 contenteditable="true" style="font-size:56px;font-weight:800;color:#FFFFFF;margin:0;line-height:1.14;letter-spacing:-0.5px;text-shadow:0 4px 24px rgba(0,0,0,0.25);">
+              Kế hoạch Triển khai<br>
+              <span style="color:#FDBA74;">Nhiệm vụ Năm 2027</span>
+            </h1>
+            <p contenteditable="true" style="font-size:19px;font-weight:400;color:#FED7AA;margin:22px 0 0 0;line-height:1.6;max-width:650px;"><br></p>
+          </div>
+
+          <!-- Cột phải: Bảng thẻ chỉ số chiến lược 2x2 -->
+          <div style="flex:0.85;display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+            <div style="background:rgba(255,255,255,0.09);backdrop-filter:blur(12px);border:1px solid rgba(254,215,170,0.24);border-radius:18px;padding:22px 20px;">
+              <p style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:#FDBA74;margin:0 0 6px 0;">Mục tiêu Doanh thu</p>
+              <p contenteditable="true" style="font-size:34px;font-weight:800;color:#FFFFFF;margin:0;line-height:1.1;">1,8 Tỷ</p>
+              <p style="font-size:13px;color:#FED7AA;margin:6px 0 0 0;">Tăng trưởng +12,5%</p>
+            </div>
+            <div style="background:rgba(255,255,255,0.09);backdrop-filter:blur(12px);border:1px solid rgba(254,215,170,0.24);border-radius:18px;padding:22px 20px;">
+              <p style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:#FDBA74;margin:0 0 6px 0;">Trụ cột Chiến lược</p>
+              <p contenteditable="true" style="font-size:34px;font-weight:800;color:#FFFFFF;margin:0;line-height:1.1;">05</p>
+              <p style="font-size:13px;color:#FED7AA;margin:6px 0 0 0;">Định hướng trọng tâm</p>
+            </div>
+            <div style="background:rgba(255,255,255,0.09);backdrop-filter:blur(12px);border:1px solid rgba(254,215,170,0.24);border-radius:18px;padding:22px 20px;">
+              <p style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:#FDBA74;margin:0 0 6px 0;">Quy mô Tuyển sinh</p>
+              <p contenteditable="true" style="font-size:34px;font-weight:800;color:#FFFFFF;margin:0;line-height:1.1;">≥ 450</p>
+              <p style="font-size:13px;color:#FED7AA;margin:6px 0 0 0;">Tái đăng ký ≥ 70%</p>
+            </div>
+            <div style="background:rgba(255,255,255,0.09);backdrop-filter:blur(12px);border:1px solid rgba(254,215,170,0.24);border-radius:18px;padding:22px 20px;">
+              <p style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:#FDBA74;margin:0 0 6px 0;">Chuyển giao KHKT</p>
+              <p contenteditable="true" style="font-size:34px;font-weight:800;color:#FFFFFF;margin:0;line-height:1.1;">10</p>
+              <p style="font-size:13px;color:#FED7AA;margin:6px 0 0 0;">Xã/Phường kết nối</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Phần chân trang bìa: Thông tin trình duyệt & thời gian -->
+        <div style="position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;padding-top:20px;border-top:1px solid rgba(254,215,170,0.22);">
+          <div style="display:flex;align-items:center;gap:28px;">
+            <p contenteditable="true" style="font-size:15px;color:#FFEDD5;margin:0;">
+              <i class="fa-solid fa-location-dot" style="color:#FB923C;margin-right:8px;"></i>Cà Mau, ngày 10 tháng 12 năm 2026
+            </p>
+            <p contenteditable="true" style="font-size:15px;color:#FFEDD5;margin:0;">
+              <i class="fa-solid fa-list-check" style="color:#FB923C;margin-right:8px;"></i>17 Nhiệm vụ trọng điểm • 04 Nhóm hành động
+            </p>
+          </div>
+          <div style="display:flex;align-items:center;gap:12px;background:rgba(0,0,0,0.25);padding:10px 20px;border-radius:12px;border:1px solid rgba(253,186,116,0.25);">
+            <i class="fa-solid fa-user-tie" style="color:#FDBA74;font-size:16px;"></i>
+            <p contenteditable="true" style="font-size:15px;color:#FFFBEB;margin:0;">
+              Giám đốc Trung tâm: <strong style="color:#FDBA74;">Chế Thị Huệ</strong>
+            </p>
+          </div>
         </div>
       </div>
-      <div class="toolbar">
-        <div class="toolbar-grid">
-          <input id="search" placeholder="Tìm nhiệm vụ, KPI, nhân sự..." aria-label="Tìm kiếm nội dung">
-          <select id="group" aria-label="Lọc theo nhóm nhiệm vụ"><option value="">Tất cả nhóm nhiệm vụ</option></select>
-          <select id="owner" aria-label="Lọc theo người chủ trì"><option value="">Tất cả chủ trì</option></select>
-          <button id="mode" class="btn-secondary">Xem tóm tắt giải pháp</button>
-          <button class="btn-primary" onclick="window.print()">In / Lưu PDF</button>
-          <button id="fullscreen" class="btn-secondary" onclick="if(document.fullscreenElement){document.exitFullscreen()}else if(document.documentElement.requestFullscreen){document.documentElement.requestFullscreen().catch(()=>{})}">Toàn màn hình</button><button id="reset" class="btn-secondary">Bỏ lọc</button>
-        </div>
-        <div id="count" class="count" aria-live="polite"></div>
-      </div>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr>
-              <th>Nhiệm vụ / Mục tiêu</th>
-              <th>Chỉ tiêu / KPI năm 2027</th>
-              <th>Giải pháp thực hiện</th>
-              <th>Thời gian thực hiện</th>
-              <th>Chủ trì, phối hợp / Ghi chú</th>
-            </tr>
-          </thead>
-          <tbody id="body"></tbody>
-        </table>
-      </div>
-    </section>
+    </div>
 
-    <section class="card section" id="recommendations">
-      <div class="section-head">
-        <div>
-          <h2>Đề xuất, kiến nghị</h2>
-          <div class="sub">Phần kiến nghị giữ nguyên tinh thần nội dung của văn bản kế hoạch.</div>
+    <!-- SLIDE 2: CHỈ TIÊU TỔNG QUÁT NĂM 2027 -->
+    <div class="slide-wrapper" style="display: none;">
+      <div class="slide-container" id="slide2" style="width: 1280px; height: 720px; padding: 48px 64px; background: rgb(255, 255, 255); flex-direction: column; transform: scale(0);">
+        <p contenteditable="true" style="font-size:14px;font-weight:700;color:#EA580C;text-transform:uppercase;letter-spacing:1px;margin:0 0 8px 0;">
+          PHẦN I • MỤC TIÊU TỔNG QUÁT
+        </p>
+        <h2 class="slide-title" contenteditable="true" style="font-size:34px;font-weight:800;color:#1C1917;margin:0 0 24px 0;line-height:1.2;">
+          Chỉ tiêu Trọng tâm Toàn Trung tâm Năm 2027
+        </h2>
+        <div style="flex-grow:1;display:flex;align-items:center;justify-content:space-between;gap:28px;">
+          <div style="flex:1 1 0;text-align:center;background:#FFF7ED;border:1px solid #FFEDD5;border-radius:20px;padding:44px 20px;">
+            <p contenteditable="true" style="font-size:64px;font-weight:800;color:#EA580C;margin:0;line-height:1.1;">1,8 tỷ</p>
+            <p contenteditable="true" style="font-size:20px;font-weight:700;color:#1C1917;margin:16px 0 6px 0;">Doanh thu mục tiêu</p>
+            <p contenteditable="true" style="font-size:17px;color:#78716C;margin:0;">Tăng 12,5% so với năm 2026</p>
+          </div>
+          <div style="flex:1 1 0;text-align:center;background:#FFFBEB;border:1px solid #FEF3C7;border-radius:20px;padding:44px 20px;">
+            <p contenteditable="true" style="font-size:64px;font-weight:800;color:#D97706;margin:0;line-height:1.1;">≥ 450</p>
+            <p contenteditable="true" style="font-size:20px;font-weight:700;color:#1C1917;margin:16px 0 6px 0;">Lượt đăng ký đóng phí</p>
+            <p contenteditable="true" style="font-size:17px;color:#78716C;margin:0;">Tỷ lệ tái đăng ký đạt ≥ 70%</p>
+          </div>
+          <div style="flex:1 1 0;text-align:center;background:#FFF7ED;border:1px solid #FFEDD5;border-radius:20px;padding:44px 20px;">
+            <p contenteditable="true" style="font-size:64px;font-weight:800;color:#C2410C;margin:0;line-height:1.1;">18</p>
+            <p contenteditable="true" style="font-size:20px;font-weight:700;color:#1C1917;margin:16px 0 6px 0;">Hoạt động ngoại khóa</p>
+            <p contenteditable="true" style="font-size:17px;color:#78716C;margin:0;">Học thuật &amp; trải nghiệm cộng đồng</p>
+          </div>
+          <div style="flex:1 1 0;text-align:center;background:#FFFBEB;border:1px solid #FEF3C7;border-radius:20px;padding:44px 20px;">
+            <p contenteditable="true" style="font-size:64px;font-weight:800;color:#B45309;margin:0;line-height:1.1;">10</p>
+            <p contenteditable="true" style="font-size:20px;font-weight:700;color:#1C1917;margin:16px 0 6px 0;">Xã/Phường kết nối</p>
+            <p contenteditable="true" style="font-size:17px;color:#78716C;margin:0;">Đồng hành chính quyền 2 cấp</p>
+          </div>
         </div>
       </div>
-      <div id="proposals" class="proposal-list"></div>
-    </section>
+    </div>
 
-    <footer>
-      Nguồn tổng hợp: KH - THỰC HIỆN NHIỆM VỤ NĂM 2027_ TTNNTH_10.12.2026.docx · Người ký: Giám đốc Trung tâm Chế Thị Huệ. File này là bản trình bày web phục vụ báo cáo, không thay thế văn bản hành chính gốc.
-    </footer>
+    <!-- SLIDE 3: 05 ĐỊNH HƯỚNG TRỌNG TÂM -->
+    <div class="slide-wrapper" style="display: none;">
+      <div class="slide-container" id="slide3" style="width: 1280px; height: 720px; padding: 48px 64px; background: rgb(255, 247, 237); flex-direction: column; transform: scale(0);">
+        <p contenteditable="true" style="font-size:14px;font-weight:700;color:#EA580C;text-transform:uppercase;letter-spacing:1px;margin:0 0 8px 0;">
+          PHẦN I • ĐỊNH HƯỚNG TRIỂN KHAI ĐỒNG BỘ
+        </p>
+        <h2 class="slide-title" contenteditable="true" style="font-size:34px;font-weight:800;color:#1C1917;margin:0 0 24px 0;line-height:1.2;">
+          05 Định hướng Trọng tâm Năm 2027
+        </h2>
+        <div style="flex-grow:1;display:flex;flex-direction:column;justify-content:center;gap:20px;">
+          <div style="display:flex;gap:20px;align-items:stretch;">
+            <div style="background:#FFFFFF;border-left:5px solid #EA580C;border-radius:14px;padding:24px 26px;flex:1 1 0;box-shadow:0 4px 12px rgba(234,88,12,0.06);">
+              <h3 contenteditable="true" style="font-size:19px;font-weight:700;color:#EA580C;margin:0 0 10px 0;">
+                01. Nhận diện thương hiệu E-Sky
+              </h3>
+              <p contenteditable="true" style="font-size:17px;color:#44403C;margin:0;line-height:1.5;">
+                Chuẩn hóa nhận diện gắn Phân hiệu; tăng 30% tiếp cận đa kênh, ≥ 48 ấn phẩm/năm.
+              </p>
+            </div>
+            <div style="background:#FFFFFF;border-left:5px solid #F97316;border-radius:14px;padding:24px 26px;flex:1 1 0;box-shadow:0 4px 12px rgba(234,88,12,0.06);">
+              <h3 contenteditable="true" style="font-size:19px;font-weight:700;color:#D97706;margin:0 0 10px 0;">
+                02. Tư vấn tuyển sinh &amp; chăm sóc
+              </h3>
+              <p contenteditable="true" style="font-size:17px;color:#44403C;margin:0;line-height:1.5;">
+                Kịp thời, tận tâm, hiệu quả, chuyên nghiệp; duy trì tỷ lệ tái đăng ký ≥ 70%.
+              </p>
+            </div>
+            <div style="background:#FFFFFF;border-left:5px solid #D97706;border-radius:14px;padding:24px 26px;flex:1 1 0;box-shadow:0 4px 12px rgba(234,88,12,0.06);">
+              <h3 contenteditable="true" style="font-size:19px;font-weight:700;color:#B45309;margin:0 0 10px 0;">
+                03. Chuẩn hóa chương trình đào tạo
+              </h3>
+              <p contenteditable="true" style="font-size:17px;color:#44403C;margin:0;line-height:1.5;">
+                100% khung chuẩn đầu ra; mở rộng mũi nhọn STEM thiếu nhi, VSTEP, IELTS, Tiếng Trung.
+              </p>
+            </div>
+          </div>
+          <div style="display:flex;gap:20px;align-items:stretch;">
+            <div style="background:#FFFFFF;border-left:5px solid #C2410C;border-radius:14px;padding:24px 26px;flex:1 1 0;box-shadow:0 4px 12px rgba(234,88,12,0.06);">
+              <h3 contenteditable="true" style="font-size:19px;font-weight:700;color:#C2410C;margin:0 0 10px 0;">
+                04. Chuyển đổi số &amp; AI có kiểm soát
+              </h3>
+              <p contenteditable="true" style="font-size:17px;color:#44403C;margin:0;line-height:1.5;">
+                Số hóa dữ liệu đồng bộ; hoàn thiện kho học liệu số và ứng dụng AI trước tháng 05/2027.
+              </p>
+            </div>
+            <div style="background:#FFFFFF;border-left:5px solid #9A3412;border-radius:14px;padding:24px 26px;flex:1 1 0;box-shadow:0 4px 12px rgba(234,88,12,0.06);">
+              <h3 contenteditable="true" style="font-size:19px;font-weight:700;color:#9A3412;margin:0 0 10px 0;">
+                05. Chuyển giao KHKT chính quyền 2 cấp
+              </h3>
+              <p contenteditable="true" style="font-size:17px;color:#44403C;margin:0;line-height:1.5;">
+                Kết nối 10 xã/phường; thí điểm ≥ 02 giải pháp số; doanh thu CĐS &amp; KHCN đạt 180 triệu.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SLIDE 4: CƠ CẤU DOANH THU 1,8 TỶ ĐỒNG -->
+    <div class="slide-wrapper" style="display: none;">
+      <div class="slide-container" id="slide4" style="width: 1280px; height: 720px; padding: 48px 64px; background: rgb(255, 255, 255); flex-direction: column; transform: scale(0);">
+        <p contenteditable="true" style="font-size:14px;font-weight:700;color:#EA580C;text-transform:uppercase;letter-spacing:1px;margin:0 0 8px 0;">
+          PHÂN BỔ NGUỒN THU (MỤC 13)
+        </p>
+        <h2 class="slide-title" contenteditable="true" style="font-size:34px;font-weight:800;color:#1C1917;margin:0 0 20px 0;line-height:1.2;">
+          Cơ cấu Chỉ tiêu Doanh thu Năm 2027 (Tổng: 1,8 tỷ đồng)
+        </h2>
+        <div id="chart-container" class="bar-chart" style="flex-grow:1;display:flex;flex-direction:column;justify-content:center;gap:14px;">
+          <div style="display:flex;align-items:center;gap:16px;">
+            <p contenteditable="true" style="width:320px;font-size:18px;font-weight:600;color:#1C1917;margin:0;">TA thiếu nhi/thiếu niên (gồm 80tr STEM)</p>
+            <div style="flex-grow:1;background:#FFEDD5;height:28px;border-radius:8px;overflow:hidden;">
+              <div style="width:100%;height:100%;background:linear-gradient(90deg, #EA580C, #F97316);"></div>
+            </div>
+            <p contenteditable="true" style="width:110px;font-size:18px;font-weight:800;color:#EA580C;text-align:right;margin:0;">830 tr</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:16px;">
+            <p contenteditable="true" style="width:320px;font-size:18px;font-weight:600;color:#1C1917;margin:0;">Tin học tại Trung tâm (10 lớp)</p>
+            <div style="flex-grow:1;background:#FFEDD5;height:28px;border-radius:8px;overflow:hidden;">
+              <div style="width:24.1%;height:100%;background:#F97316;"></div>
+            </div>
+            <p contenteditable="true" style="width:110px;font-size:18px;font-weight:800;color:#1C1917;text-align:right;margin:0;">200 tr</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:16px;">
+            <p contenteditable="true" style="width:320px;font-size:18px;font-weight:600;color:#1C1917;margin:0;">VSTEP liên kết (03 lớp / 100 HV)</p>
+            <div style="flex-grow:1;background:#FFEDD5;height:28px;border-radius:8px;overflow:hidden;">
+              <div style="width:24.1%;height:100%;background:#FB923C;"></div>
+            </div>
+            <p contenteditable="true" style="width:110px;font-size:18px;font-weight:800;color:#EA580C;text-align:right;margin:0;">200 tr</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:16px;">
+            <p contenteditable="true" style="width:320px;font-size:18px;font-weight:600;color:#1C1917;margin:0;">Tiếng Anh giao tiếp (≥ 08 lớp)</p>
+            <div style="flex-grow:1;background:#FFEDD5;height:28px;border-radius:8px;overflow:hidden;">
+              <div style="width:21.7%;height:100%;background:#D97706;"></div>
+            </div>
+            <p contenteditable="true" style="width:110px;font-size:18px;font-weight:800;color:#1C1917;text-align:right;margin:0;">180 tr</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:16px;">
+            <p contenteditable="true" style="width:320px;font-size:18px;font-weight:600;color:#1C1917;margin:0;">CĐS &amp; Chuyển giao KHCN địa phương</p>
+            <div style="flex-grow:1;background:#FFEDD5;height:28px;border-radius:8px;overflow:hidden;">
+              <div style="width:21.7%;height:100%;background:#C2410C;"></div>
+            </div>
+            <p contenteditable="true" style="width:110px;font-size:18px;font-weight:800;color:#C2410C;text-align:right;margin:0;">180 tr</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:16px;">
+            <p contenteditable="true" style="width:320px;font-size:18px;font-weight:600;color:#1C1917;margin:0;">IELTS (Quy mô 40 lượt học viên)</p>
+            <div style="flex-grow:1;background:#FFEDD5;height:28px;border-radius:8px;overflow:hidden;">
+              <div style="width:14.5%;height:100%;background:#F59E0B;"></div>
+            </div>
+            <p contenteditable="true" style="width:110px;font-size:18px;font-weight:800;color:#1C1917;text-align:right;margin:0;">120 tr</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:16px;">
+            <p contenteditable="true" style="width:320px;font-size:18px;font-weight:600;color:#1C1917;margin:0;">Khảo thí UDCNTT &amp; dịch vụ khác</p>
+            <div style="flex-grow:1;background:#FFEDD5;height:28px;border-radius:8px;overflow:hidden;">
+              <div style="width:10.8%;height:100%;background:#9A3412;"></div>
+            </div>
+            <p contenteditable="true" style="width:110px;font-size:18px;font-weight:800;color:#1C1917;text-align:right;margin:0;">90 tr</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:16px;">
+            <p contenteditable="true" style="width:320px;font-size:18px;font-weight:600;color:#1C1917;margin:0;">Tiếng Trung (≥ 04 lớp)</p>
+            <div style="flex-grow:1;background:#FFEDD5;height:28px;border-radius:8px;overflow:hidden;">
+              <div style="width:9.6%;height:100%;background:#B45309;"></div>
+            </div>
+            <p contenteditable="true" style="width:110px;font-size:18px;font-weight:800;color:#1C1917;text-align:right;margin:0;">80 tr</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SLIDE 5: LỘ TRÌNH DOANH THU 4 QUÝ -->
+    <div class="slide-wrapper" style="display: none;">
+      <div class="slide-container" id="slide5" style="width: 1280px; height: 720px; padding: 48px 64px; background: rgb(255, 247, 237); flex-direction: column; transform: scale(0);">
+        <p contenteditable="true" style="font-size:14px;font-weight:700;color:#EA580C;text-transform:uppercase;letter-spacing:1px;margin:0 0 8px 0;">
+          TIẾN ĐỘ TÀI CHÍNH NĂM 2027
+        </p>
+        <h2 class="slide-title" contenteditable="true" style="font-size:34px;font-weight:800;color:#1C1917;margin:0 0 24px 0;line-height:1.2;">
+          Phân bổ Doanh thu theo 04 Quý
+        </h2>
+        <div style="flex-grow:1;display:flex;align-items:center;justify-content:space-between;gap:24px;">
+          <div style="flex:1 1 0;background:#FFFFFF;border-top:5px solid #FB923C;border-radius:16px;padding:36px 24px;text-align:center;box-shadow:0 4px 12px rgba(234,88,12,0.06);">
+            <p contenteditable="true" style="font-size:16px;font-weight:700;color:#78716C;margin:0 0 12px 0;">QUÝ I / 2027</p>
+            <p contenteditable="true" style="font-size:50px;font-weight:800;color:#1C1917;margin:0 0 12px 0;">360 tr</p>
+            <p contenteditable="true" style="font-size:17px;color:#57534E;margin:0;">Giao KPI &amp; khởi động tuyển sinh</p>
+          </div>
+          <div style="flex:1 1 0;background:#FFFFFF;border-top:5px solid #F97316;border-radius:16px;padding:36px 24px;text-align:center;box-shadow:0 4px 12px rgba(234,88,12,0.06);">
+            <p contenteditable="true" style="font-size:16px;font-weight:700;color:#EA580C;margin:0 0 12px 0;">QUÝ II / 2027</p>
+            <p contenteditable="true" style="font-size:50px;font-weight:800;color:#EA580C;margin:0 0 12px 0;">450 tr</p>
+            <p contenteditable="true" style="font-size:17px;color:#57534E;margin:0;">Hoàn thành học liệu số &amp; sơ kết T6</p>
+          </div>
+          <div style="flex:1 1 0;background:#FFFFFF;border-top:5px solid #C2410C;border-radius:16px;padding:36px 24px;text-align:center;box-shadow:0 4px 12px rgba(234,88,12,0.06);">
+            <p contenteditable="true" style="font-size:16px;font-weight:700;color:#C2410C;margin:0 0 12px 0;">QUÝ III / 2027</p>
+            <p contenteditable="true" style="font-size:50px;font-weight:800;color:#C2410C;margin:0 0 12px 0;">540 tr</p>
+            <p contenteditable="true" style="font-size:17px;color:#57534E;margin:0;">Cao điểm hè &amp; mở rộng đào tạo</p>
+          </div>
+          <div style="flex:1 1 0;background:#FFFFFF;border-top:5px solid #D97706;border-radius:16px;padding:36px 24px;text-align:center;box-shadow:0 4px 12px rgba(234,88,12,0.06);">
+            <p contenteditable="true" style="font-size:16px;font-weight:700;color:#D97706;margin:0 0 12px 0;">QUÝ IV / 2027</p>
+            <p contenteditable="true" style="font-size:50px;font-weight:800;color:#D97706;margin:0 0 12px 0;">450 tr</p>
+            <p contenteditable="true" style="font-size:17px;color:#57534E;margin:0;">Tổng kết năm &amp; dự thảo KH 2028</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SLIDE 6: NHÓM I - THƯƠNG HIỆU & TUYỂN SINH -->
+    <div class="slide-wrapper" style="display: none;">
+      <div class="slide-container" id="slide6" style="width: 1280px; height: 720px; padding: 48px 64px; background: rgb(255, 255, 255); flex-direction: column; transform: scale(0);">
+        <p contenteditable="true" style="font-size:14px;font-weight:700;color:#EA580C;text-transform:uppercase;letter-spacing:1px;margin:0 0 8px 0;">
+          NHÓM NHIỆM VỤ I (MỤC 1 – 3)
+        </p>
+        <h2 class="slide-title" contenteditable="true" style="font-size:34px;font-weight:800;color:#1C1917;margin:0 0 24px 0;line-height:1.2;">
+          Phát triển Thương hiệu E-Sky &amp; Tuyển sinh
+        </h2>
+        <div style="flex-grow:1;display:flex;align-items:center;gap:48px;">
+          <div style="flex:1 1 0;background:#FFF7ED;padding:32px;border-radius:18px;border:1px solid #FFEDD5;">
+            <h3 contenteditable="true" style="font-size:22px;font-weight:700;color:#EA580C;margin:0 0 16px 0;">
+              <i class="fa-solid fa-bullhorn mr-2"></i> Truyền thông số &amp; Ngoại khóa
+            </h3>
+            <ul style="font-size:19px;color:#292524;line-height:1.75;padding-left:22px;">
+              <li contenteditable="true"><b>Truyền thông:</b> ≥ 06 livestream, ≥ 48 ấn phẩm/năm.</li>
+              <li contenteditable="true"><b>Độ phủ:</b> Tăng 30% lượt tiếp cận mạng xã hội.</li>
+              <li contenteditable="true"><b>Ngoại khóa:</b> 18 sự kiện (Tin học trẻ, English/STEM Challenge).</li>
+              <li contenteditable="true"><b>Phụ trách:</b> Huỳnh Phương Thúy &amp; Phó Giám đốc.</li>
+            </ul>
+          </div>
+          <div style="flex:1 1 0;background:#FFFBEB;padding:32px;border-radius:18px;border:1px solid #FEF3C7;">
+            <h3 contenteditable="true" style="font-size:22px;font-weight:700;color:#C2410C;margin:0 0 16px 0;">
+              <i class="fa-solid fa-user-check mr-2"></i> Tư vấn Chuyên nghiệp &amp; KPI
+            </h3>
+            <ul style="font-size:19px;color:#292524;line-height:1.75;padding-left:22px;">
+              <li contenteditable="true"><b>Phương châm:</b> Kịp thời, tận tâm, hiệu quả và chuyên nghiệp.</li>
+              <li contenteditable="true"><b>Giám đốc &amp; TV-CS:</b> 100 học viên / vị trí.</li>
+              <li contenteditable="true"><b>Phó Giám đốc, HC-GV &amp; GVCH:</b> 50 học viên / người.</li>
+              <li contenteditable="true"><b>Quản lý Lead:</b> 100% cập nhật trạng thái; tái đăng ký ≥ 70%.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SLIDE 7: NHÓM II - CHUẨN HÓA ĐÀO TẠO & CHƯƠNG TRÌNH MỚI -->
+    <div class="slide-wrapper" style="display: none;">
+      <div class="slide-container" id="slide7" style="width: 1280px; height: 720px; padding: 48px 64px; background: rgb(255, 247, 237); flex-direction: column; transform: scale(0);">
+        <p contenteditable="true" style="font-size:14px;font-weight:700;color:#EA580C;text-transform:uppercase;letter-spacing:1px;margin:0 0 8px 0;">
+          NHÓM NHIỆM VỤ II (MỤC 4 – 7)
+        </p>
+        <h2 class="slide-title" contenteditable="true" style="font-size:34px;font-weight:800;color:#1C1917;margin:0 0 24px 0;line-height:1.2;">
+          Mở rộng Các Mũi nhọn Đào tạo Chuyên sâu
+        </h2>
+        <div style="flex-grow:1;display:flex;align-items:center;">
+          <table style="width:100%;border-collapse:collapse;background:#FFFFFF;border-radius:16px;overflow:hidden;box-shadow:0 4px 16px rgba(234,88,12,0.08);">
+            <thead>
+              <tr style="background:#EA580C;color:#FFFFFF;font-size:18px;text-align:left;">
+                <th contenteditable="true" style="padding:18px 22px;">Chương trình đào tạo</th>
+                <th contenteditable="true" style="padding:18px 22px;">Quy mô chỉ tiêu</th>
+                <th contenteditable="true" style="padding:18px 22px;">Doanh thu</th>
+                <th contenteditable="true" style="padding:18px 22px;">Đầu mối chuyên môn</th>
+              </tr>
+            </thead>
+            <tbody style="font-size:18px;color:#292524;">
+              <tr style="border-bottom:1px solid #FFEDD5;">
+                <td contenteditable="true" style="padding:16px 22px;font-weight:700;">TA Thiếu nhi &amp; Thiếu niên</td>
+                <td contenteditable="true" style="padding:16px 22px;">Tái đăng ký ≥ 75%</td>
+                <td contenteditable="true" style="padding:16px 22px;font-weight:700;color:#EA580C;">750 triệu</td>
+                <td contenteditable="true" style="padding:16px 22px;">N. Thảo Nguyên, V. Gia Phú</td>
+              </tr>
+              <tr style="border-bottom:1px solid #FFEDD5;background:#FFFBF7;">
+                <td contenteditable="true" style="padding:16px 22px;font-weight:700;">STEM Thiếu nhi (Mới)</td>
+                <td contenteditable="true" style="padding:16px 22px;">≥ 04 lớp (02 lớp thí điểm)</td>
+                <td contenteditable="true" style="padding:16px 22px;font-weight:700;color:#EA580C;">80 triệu</td>
+                <td contenteditable="true" style="padding:16px 22px;">Phó Giám đốc, N. Thảo Nguyên</td>
+              </tr>
+              <tr style="border-bottom:1px solid #FFEDD5;">
+                <td contenteditable="true" style="padding:16px 22px;font-weight:700;">TA Giao tiếp</td>
+                <td contenteditable="true" style="padding:16px 22px;">Tối thiểu 08 lớp trong tuần</td>
+                <td contenteditable="true" style="padding:16px 22px;font-weight:700;color:#EA580C;">180 triệu</td>
+                <td contenteditable="true" style="padding:16px 22px;">Đặng Thị Triệu Vy</td>
+              </tr>
+              <tr style="border-bottom:1px solid #FFEDD5;background:#FFFBF7;">
+                <td contenteditable="true" style="padding:16px 22px;font-weight:700;">VSTEP liên kết</td>
+                <td contenteditable="true" style="padding:16px 22px;">03 lớp / 100 lượt học viên</td>
+                <td contenteditable="true" style="padding:16px 22px;font-weight:700;color:#EA580C;">200 triệu</td>
+                <td contenteditable="true" style="padding:16px 22px;">Giám đốc, Vương Gia Phú</td>
+              </tr>
+              <tr>
+                <td contenteditable="true" style="padding:16px 22px;font-weight:700;">IELTS &amp; Tiếng Trung</td>
+                <td contenteditable="true" style="padding:16px 22px;">40 HV IELTS &amp; ≥ 04 lớp Trung</td>
+                <td contenteditable="true" style="padding:16px 22px;font-weight:700;color:#EA580C;">200 triệu</td>
+                <td contenteditable="true" style="padding:16px 22px;">Đặng Minh Khải</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- SLIDE 8: NHÓM II - ĐẢM BẢO CHẤT LƯỢNG & ĐỘI NGŨ -->
+    <div class="slide-wrapper" style="display: none;">
+      <div class="slide-container" id="slide8" style="width: 1280px; height: 720px; padding: 48px 64px; background: rgb(255, 255, 255); flex-direction: column; transform: scale(0);">
+        <p contenteditable="true" style="font-size:14px;font-weight:700;color:#EA580C;text-transform:uppercase;letter-spacing:1px;margin:0 0 8px 0;">
+          NHÓM NHIỆM VỤ II (MỤC 8 – 9)
+        </p>
+        <h2 class="slide-title" contenteditable="true" style="font-size:34px;font-weight:800;color:#1C1917;margin:0 0 24px 0;line-height:1.2;">
+          Kiểm soát Chất lượng Giảng dạy &amp; Phát triển Đội ngũ
+        </h2>
+        <div style="flex-grow:1;display:flex;align-items:center;">
+          <div style="background:#FFF7ED;border:1px solid #FFEDD5;border-radius:20px;padding:36px 44px;width:100%;">
+            <ul style="font-size:21px;color:#292524;line-height:1.95;padding-left:24px;">
+              <li contenteditable="true"><b style="color:#EA580C;">Chuẩn đầu ra:</b> 100% chương trình có bộ tiêu chí đánh giá chuẩn đầu ra.</li>
+              <li contenteditable="true"><b style="color:#EA580C;">Dự giờ định kỳ:</b> Tối thiểu 02 lần/GV/năm và kiểm tra chéo 100% hồ sơ lớp.</li>
+              <li contenteditable="true"><b style="color:#EA580C;">Khảo sát chất lượng:</b> Tỷ lệ phản hồi đạt &gt; 85%, lập 04 báo cáo quý/năm.</li>
+              <li contenteditable="true"><b style="color:#EA580C;">Định mức GVCH:</b> 500 tiết/năm học và 02 sản phẩm chuyên môn/GV/năm.</li>
+              <li contenteditable="true"><b style="color:#EA580C;">Bồi dưỡng nhân sự:</b> 04 buổi tập huấn GV, 02 đợt nghiệp vụ TG/CTV.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SLIDE 9: NHÓM III - CHUYỂN ĐỔI SỐ & QUẢN TRỊ DỮ LIỆU -->
+    <div class="slide-wrapper" style="display: none;">
+      <div class="slide-container" id="slide9" style="width: 1280px; height: 720px; padding: 48px 64px; background: rgb(255, 247, 237); flex-direction: column; transform: scale(0);">
+        <p contenteditable="true" style="font-size:14px;font-weight:700;color:#C2410C;text-transform:uppercase;letter-spacing:1px;margin:0 0 8px 0;">
+          NHÓM NHIỆM VỤ III (MỤC 10 – 14)
+        </p>
+        <h2 class="slide-title" contenteditable="true" style="font-size:34px;font-weight:800;color:#1C1917;margin:0 0 24px 0;line-height:1.2;">
+          Số hóa Toàn diện Quản lý, Giảng dạy &amp; Khảo thí
+        </h2>
+        <div style="flex-grow:1;display:flex;align-items:center;gap:24px;">
+          <div style="background:#FFFFFF;border-top:5px solid #F97316;border-radius:16px;padding:36px 28px;flex:1 1 0;box-shadow:0 4px 12px rgba(234,88,12,0.06);">
+            <i class="fa-solid fa-laptop-code" style="font-size:36px;color:#F97316;margin-bottom:18px;"></i>
+            <h3 contenteditable="true" style="font-size:22px;font-weight:700;color:#1C1917;margin:0 0 12px 0;">
+              Học liệu số &amp; Tin học – AI
+            </h3>
+            <p contenteditable="true" style="font-size:18px;color:#57534E;margin:0;line-height:1.5;">
+              Hoàn thành kho học liệu số trước T05/2027; mở 10 lớp Tin học (200 triệu).
+            </p>
+          </div>
+          <div style="background:#FFFFFF;border-top:5px solid #EA580C;border-radius:16px;padding:36px 28px;flex:1 1 0;box-shadow:0 4px 12px rgba(234,88,12,0.06);">
+            <i class="fa-solid fa-shield-halved" style="font-size:36px;color:#EA580C;margin-bottom:18px;"></i>
+            <h3 contenteditable="true" style="font-size:22px;font-weight:700;color:#1C1917;margin:0 0 12px 0;">
+              Mã hóa ngân hàng đề thi
+            </h3>
+            <p contenteditable="true" style="font-size:18px;color:#57534E;margin:0;line-height:1.5;">
+              100% đề thi mã hóa bảo mật; bàn giao hồ sơ trước thi ≥ 03 ngày.
+            </p>
+          </div>
+          <div style="background:#FFFFFF;border-top:5px solid #D97706;border-radius:16px;padding:36px 28px;flex:1 1 0;box-shadow:0 4px 12px rgba(234,88,12,0.06);">
+            <i class="fa-solid fa-database" style="font-size:36px;color:#D97706;margin-bottom:18px;"></i>
+            <h3 contenteditable="true" style="font-size:22px;font-weight:700;color:#1C1917;margin:0 0 12px 0;">
+              Điều hành dựa trên dữ liệu
+            </h3>
+            <p contenteditable="true" style="font-size:18px;color:#57534E;margin:0;line-height:1.5;">
+              100% giờ GVNN có minh chứng đối chiếu; kiểm tra kỹ thuật 02 tuần/lần.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SLIDE 10: NHÓM IV - CHUYỂN GIAO KHKT CÙNG CHÍNH QUYỀN 2 CẤP -->
+    <div class="slide-wrapper" style="display: none;">
+      <div class="slide-container" id="slide10" style="width: 1280px; height: 720px; padding: 48px 64px; background: rgb(255, 255, 255); flex-direction: column; transform: scale(0);">
+        <p contenteditable="true" style="font-size:14px;font-weight:700;color:#C2410C;text-transform:uppercase;letter-spacing:1px;margin:0 0 8px 0;">
+          NHÓM NHIỆM VỤ IV (MỤC 15 – 17)
+        </p>
+        <h2 class="slide-title" contenteditable="true" style="font-size:34px;font-weight:800;color:#1C1917;margin:0 0 24px 0;line-height:1.2;">
+          Chuyển giao KHKT Đồng hành cùng Chính quyền 2 cấp
+        </h2>
+        <div style="flex-grow:1;display:flex;align-items:center;gap:48px;">
+          <div style="flex:1 1 0;background:#FFF7ED;padding:32px;border-radius:18px;border:1px solid #FFEDD5;">
+            <h3 contenteditable="true" style="font-size:22px;font-weight:700;color:#C2410C;margin:0 0 16px 0;">
+              <i class="fa-solid fa-microchip mr-2"></i> Chuyển giao Giải pháp Công nghệ &amp; AI
+            </h3>
+            <ul style="font-size:19px;color:#292524;line-height:1.75;padding-left:22px;">
+              <li contenteditable="true"><b>Khảo sát hiện trạng:</b> Tối thiểu 05 đơn vị có nhu cầu.</li>
+              <li contenteditable="true"><b>Phương án số:</b> Đề xuất ≥ 03 phương án nền tảng số.</li>
+              <li contenteditable="true"><b>Thí điểm thực tế:</b> Triển khai ≥ 02 giải pháp được duyệt.</li>
+              <li contenteditable="true"><b>Bàn giao chuẩn:</b> 100% có tài liệu hướng dẫn &amp; hỗ trợ.</li>
+            </ul>
+          </div>
+          <div style="flex:1 1 0;background:#FFFBEB;padding:32px;border-radius:18px;border:1px solid #FEF3C7;">
+            <h3 contenteditable="true" style="font-size:22px;font-weight:700;color:#EA580C;margin:0 0 16px 0;">
+              <i class="fa-solid fa-building-columns mr-2"></i> Liên kết Đào tạo &amp; Khảo thí Địa phương
+            </h3>
+            <ul style="font-size:19px;color:#292524;line-height:1.75;padding-left:22px;">
+              <li contenteditable="true"><b>Mạng lưới cơ sở:</b> Tiếp cận 10 xã/phường, 05 đầu mối.</li>
+              <li contenteditable="true"><b>Đào tạo đặt hàng:</b> 04 lớp Tin học số &amp; 04 lớp ngoại ngữ.</li>
+              <li contenteditable="true"><b>Doanh thu liên kết:</b> Đạt 180 triệu đồng (ngoài VSTEP).</li>
+              <li contenteditable="true"><b>Khảo thí UDCNTT:</b> Doanh thu đạt 90 triệu đồng.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SLIDE 11: ĐỀ XUẤT & KIẾN NGHỊ BAN GIÁM ĐỐC -->
+    <div class="slide-wrapper" style="display: none;">
+      <div class="slide-container" id="slide11" style="width: 1280px; height: 720px; padding: 48px 64px; background: rgb(255, 247, 237); flex-direction: column; transform: scale(0);">
+        <p contenteditable="true" style="font-size:14px;font-weight:700;color:#D97706;text-transform:uppercase;letter-spacing:1px;margin:0 0 8px 0;">
+          PHẦN III • ĐỀ XUẤT, KIẾN NGHỊ
+        </p>
+        <h2 class="slide-title" contenteditable="true" style="font-size:34px;font-weight:800;color:#1C1917;margin:0 0 24px 0;line-height:1.2;">
+          03 Nhóm Kiến nghị Ban Giám đốc Phân hiệu
+        </h2>
+        <div style="flex-grow:1;display:flex;align-items:center;gap:24px;">
+          <div style="background:#FFFFFF;border-top:5px solid #EA580C;border-radius:16px;padding:36px 28px;flex:1 1 0;box-shadow:0 4px 12px rgba(234,88,12,0.06);">
+            <i class="fa-solid fa-coins" style="font-size:36px;color:#EA580C;margin-bottom:18px;"></i>
+            <h3 contenteditable="true" style="font-size:22px;font-weight:700;color:#1C1917;margin:0 0 12px 0;">
+              01. Chỉ tiêu &amp; hạch toán
+            </h3>
+            <p contenteditable="true" style="font-size:18px;color:#57534E;margin:0;line-height:1.5;">
+              Phê duyệt chỉ tiêu doanh thu 1,8 tỷ và nguyên tắc hạch toán liên kết ngay T01/2027.
+            </p>
+          </div>
+          <div style="background:#FFFFFF;border-top:5px solid #D97706;border-radius:16px;padding:36px 28px;flex:1 1 0;box-shadow:0 4px 12px rgba(234,88,12,0.06);">
+            <i class="fa-solid fa-graduation-cap" style="font-size:36px;color:#D97706;margin-bottom:18px;"></i>
+            <h3 contenteditable="true" style="font-size:22px;font-weight:700;color:#1C1917;margin:0 0 12px 0;">
+              02. Thí điểm STEM &amp; VSTEP
+            </h3>
+            <p contenteditable="true" style="font-size:18px;color:#57534E;margin:0;line-height:1.5;">
+              Duyệt chủ trương STEM thiếu nhi, trang bị thiết bị an toàn &amp; khung mức thu học phí.
+            </p>
+          </div>
+          <div style="background:#FFFFFF;border-top:5px solid #C2410C;border-radius:16px;padding:36px 28px;flex:1 1 0;box-shadow:0 4px 12px rgba(234,88,12,0.06);">
+            <i class="fa-solid fa-handshake" style="font-size:36px;color:#C2410C;margin-bottom:18px;"></i>
+            <h3 contenteditable="true" style="font-size:22px;font-weight:700;color:#1C1917;margin:0 0 12px 0;">
+              03. Cơ chế phối hợp CĐS
+            </h3>
+            <p contenteditable="true" style="font-size:18px;color:#57534E;margin:0;line-height:1.5;">
+              Thống nhất phối hợp Phòng NCKH&amp;CĐS, QHDN&amp;HTQT và dự toán chuyển giao KHKT.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SLIDE 12: KẾT THÚC & CAM KẾT (CAM ĐẬM & ẤM) -->
+    <div class="slide-wrapper" style="display: none;">
+      <div class="slide-container" id="slide12" style="width: 1280px; height: 720px; padding: 64px; background: linear-gradient(135deg, rgb(67, 20, 7) 0%, rgb(124, 45, 18) 55%, rgb(194, 65, 12) 100%); flex-direction: column; justify-content: center; align-items: center; text-align: center; transform: scale(0);">
+        <p contenteditable="true" style="font-size:15px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#FDBA74;margin:0 0 16px 0;">
+          TRUNG TÂM NGOẠI NGỮ VÀ TIN HỌC (E-SKY)
+        </p>
+        <h2 contenteditable="true" style="font-size:48px;font-weight:800;color:#FFFBEB;margin:0 0 20px 0;line-height:1.2;">
+          Trân trọng Cảm ơn Ban Giám đốc
+        </h2>
+        <p contenteditable="true" style="font-size:20px;color:#FED7AA;max-width:780px;margin:0 0 32px 0;line-height:1.6;">
+          Cam kết chỉ triển khai chương trình mới khi đáp ứng đầy đủ điều kiện chuyên môn, tài chính, pháp lý và thẩm quyền theo quy định.
+        </p>
+        <div style="width:72px;height:4px;background:#F97316;border-radius:99px;margin:0 0 24px 0;"></div>
+        <p contenteditable="true" style="font-size:19px;font-weight:700;color:#FDBA74;margin:0;">
+          GIÁM ĐỐC: CHẾ THỊ HUỆ
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <!-- THANH ĐIỀU KHIỂN TRÌNH CHIẾU WEB NỔI Ở DƯỚI -->
+  <div class="fixed bottom-4 left-1/2 -translate-x-1/2 z-50 bg-stone-900/95 backdrop-blur-md text-white px-4 py-2.5 rounded-full shadow-2xl border border-orange-500/30 flex items-center gap-3 sm:gap-5">
+    <button id="prevBtn" onclick="changeSlide(-1)" class="p-2 hover:bg-orange-600 rounded-full transition flex items-center justify-center" title="Slide trước (Mũi tên trái)" style="opacity: 0.4;">
+      <i class="fa-solid fa-chevron-left"></i>
+    </button>
+
+    <div class="flex items-center gap-2 text-sm font-semibold">
+      <span class="text-orange-400">Slide</span>
+      <span id="currentSlideNum">1</span>
+      <span class="text-stone-400">/</span>
+      <span id="totalSlidesNum">12</span>
+    </div>
+
+    <button id="nextBtn" onclick="changeSlide(1)" class="p-2 hover:bg-orange-600 rounded-full transition flex items-center justify-center" title="Slide tiếp theo (Mũi tên phải)" style="opacity: 1;">
+      <i class="fa-solid fa-chevron-right"></i>
+    </button>
+
+    <div class="h-5 w-px bg-stone-700"></div>
+
+    <button id="overviewBtn" onclick="toggleOverview()" class="px-3 py-1.5 bg-stone-800 hover:bg-orange-600 rounded-full text-xs sm:text-sm font-medium transition flex items-center gap-1.5" title="Xem tất cả các slide">
+      <i class="fa-solid fa-table-cells-large text-orange-400"></i>
+      <span class="hidden sm:inline">Tất cả slide</span>
+    </button>
+
+    <button onclick="toggleFullScreen()" class="px-3 py-1.5 bg-orange-600 hover:bg-orange-500 rounded-full text-xs sm:text-sm font-semibold transition flex items-center gap-1.5 shadow-md" title="Trình chiếu toàn màn hình">
+      <i class="fa-solid fa-expand"></i>
+      <span class="hidden sm:inline">Trình chiếu</span>
+    </button>
   </div>
 
   <script>
-    const D={"groups": ["I. QUẢN TRỊ, ĐIỀU HÀNH, TÀI CHÍNH VÀ PHÁT TRIỂN NHÂN SỰ", "II. PHÁT TRIỂN CHƯƠNG TRÌNH VÀ TỔ CHỨC ĐÀO TẠO", "III. KHẢO THÍ, ĐẢM BẢO CHẤT LƯỢNG VÀ PHÁT TRIỂN HỌC LIỆU", "IV. CHUYỂN ĐỔI SỐ VÀ CHUYỂN GIAO KHOA HỌC CÔNG NGHỆ – PHÁT TRIỂN THỊ TRƯỜNG", "V. TUYỂN SINH, TRUYỀN THÔNG VÀ CHĂM SÓC HỌC VIÊN", "VI. HOẠT ĐỘNG NGOẠI KHÓA, TRẢI NGHIỆM VÀ PHÁT TRIỂN CHUYÊN MÔN", "VII. HÀNH CHÍNH, GIÁO VỤ, CƠ SỞ VẬT CHẤT VÀ CHUYỂN ĐỔI SỐ"], "rows": [{"id": 1, "group": 0, "c": ["1. Tăng trưởng doanh thu và nâng cao hiệu quả tài chính", "- Tổng doanh thu đạt 1,8 tỷ đồng (tăng 12,5% so với năm 2026).", "Giao chỉ tiêu doanh thu chi tiết (đơn vị: triệu đồng):\n- Tiếng Anh thiếu nhi/thiếu niên: 830;\n- Tiếng Anh giao tiếp: 180;\n- Tin học: 200;\n- VSTEP liên kết: 120;\n- IELTS: 120;\n- Chuyển đổi số và chuyển giao khoa học công nghệ: 180;\n- Tiếng Trung: 80;\n- Khảo thí và dịch vụ khác: 90.\n- Thực hiện phân loại rạch ròi từng nguồn thu; định kỳ đối chiếu doanh thu ghi nhận, khoản thanh toán đối tác, chi phí và công nợ; bảo đảm không tính trùng doanh thu liên kết.\n- Kiểm soát hiệu quả tài chính từng chương trình đào tạo; tối ưu chi phí và nâng cao hiệu quả khai thác nguồn lực hiện có.\n- Tổng cộng: 1.8 tỷ đồng; rà soát học phí, sĩ số và tỷ lệ phân chia doanh thu trước khi giao KPI chi tiết.\n- Doanh thu đào tạo, tập huấn và dịch vụ chuyển đổi số và chuyển giao khoa học công nghệ được ghi nhận vào nhóm nguồn thu 180 triệu đồng tương ứng khi phù hợp, trong tổng chỉ tiêu 1,8 tỷ đồng; không tính trùng giữa các nhiệm vụ 17 và 24.", "- Tháng 01/2027: Giao KPI.\n- Phân bổ theo quý:\n+ Quý I: 360 triệu đồng.\n+ Quý II: 450 triệu đồng.\n+ Quý III: 540 triệu đồng.\n+ Quý IV: 450 triệu đồng.\n- Đối chiếu doanh thu, chi phí và công nợ hằng tháng.\n- Đánh giá kết quả thực hiện và điều chỉnh giải pháp theo quý.\n- Tháng 6/2027: Sơ kết.\n- Tháng 12/2027: Tổng kết, đánh giá KPI năm.", "- Chủ trì: Giám đốc Trung tâm\n- Phối hợp: Phó Giám đốc; HC-GV; Phòng Tài chính - Kế toán; các đầu mối chương trình."], "short": "Giao KPI theo nguồn thu; đối chiếu doanh thu, chi phí, công nợ; không tính trùng doanh thu liên kết."}, {"id": 2, "group": 0, "c": ["2. Kiện toàn công tác quản trị và phân công nhân sự", "- 100% vị trí việc làm được giao KPI cụ thể.\n- Thực hiện 12 kỳ rà soát tháng và 04 kỳ đánh giá quý.", "- Rà soát quy định chức năng, nhiệm vụ; đối chiếu bảng PCNV giai đoạn 2026–2027; phân định rõ ranh giới trách nhiệm, bàn giao dứt điểm các đầu việc kiêm nhiệm; trình phê duyệt và phổ biến toàn đơn vị.", "- Tháng 01/2027: Ban hành phân công.\n- Đánh giá định kỳ tháng/quý.", "- Chủ trì: Giám đốc Trung tâm.\n- Phối hợp: Phó Giám đốc; HC-GV; Toàn thể nhân sự Trung tâm."], "short": "Rà soát chức năng, PCNV; phân định trách nhiệm, bàn giao và trình phê duyệt."}, {"id": 3, "group": 0, "c": ["3. Phát triển đội ngũ nhân sự tại chỗ", "- 100% nhân sự có hồ sơ năng lực và kế hoạch phát triển cá nhân.\n- Tổ chức 04 buổi bồi dưỡng chuyên môn.\n- Bồi dưỡng 02 GV STEM và 02 nhân sự phụ trách VSTEP/IELTS.\n- Đạt 02 sản phẩm chuyên môn/GVCH/năm và 500 tiết/năm học/GVCH theo PCNV.\n- HC-GV: 60 tiết/năm học theo PCNV; kiểm tra hồ sơ pháp lý GVNN trước phân công.", "- Đánh giá năng lực đầu năm, xây dựng lộ trình bồi dưỡng, tổ chức dự giờ, cố vấn chuyên môn và tập huấn ứng dụng AI; nghiệm thu sản phẩm học thuật định kỳ.\n- Xây dựng phương án nhân sự dự phòng; cân đối định mức giờ giảng và công tác kiêm nhiệm.\n- Ưu tiên bồi dưỡng nội bộ, sử dụng nguồn lực hiện có và cân đối ngân sách.", "- Tháng 01/2027: Đánh giá năng lực.\n- Bồi dưỡng định kỳ 02 tháng/lần; nghiệm thu hằng quý.", "- Chủ trì: Phó Giám đốc.\n- Phối hợp: Giám đốc Trung tâm; HC-GV; GVCH; Phòng Hành chính – Tổng hợp."], "short": "Đánh giá năng lực; bồi dưỡng, dự giờ, cố vấn, tập huấn AI; cân đối nhân sự và ngân sách."}, {"id": 4, "group": 0, "c": ["4. Quản lý đội ngũ Trợ giảng và Cộng tác viên", "- Tổ chức 02 đợt tập huấn nghiệp vụ/năm.\n- Thực hiện 12 kỳ đánh giá hiệu quả công việc hằng tháng.", "- Rà soát danh sách và đánh giá năng lực đội ngũ; ban hành hướng dẫn ghi chép nhật ký hỗ trợ lớp học, quy trình xác nhận giờ giảng của Giảng viên nước ngoài (GVNN), quy định bảo mật thông tin và xử lý tình huống phát sinh.", "- Tập huấn vào tháng 02 và tháng 08/2027.\n- Đánh giá định kỳ hằng tháng.", "- Chủ trì: Phó Giám đốc\n- Phối hợp: Đặng Thị Triệu Vy; HC-GV; TG/CTV."], "short": "Rà soát năng lực; chuẩn hóa nhật ký hỗ trợ, xác nhận giờ GVNN, bảo mật và xử lý tình huống."}, {"id": 5, "group": 0, "c": ["5. Đánh giá kết quả thực hiện và cải tiến công tác điều hành", "- Hoàn thành 12 báo cáo tháng, 04 báo cáo quý.\n- Hoàn thành 01 báo cáo tổng kết năm 2027 và dự thảo Kế hoạch năm 2028.", "- Đối chiếu kết quả thực tế với chỉ tiêu cả năm (nguyên tắc không ghi nhận hoàn thành đối với các đầu việc thiếu minh chứng); đánh giá mức độ hoàn thành KPI, các tồn tại và rủi ro phát sinh; trình Kế hoạch năm 2028 và duy trì cơ chế báo cáo định kỳ.", "- Báo cáo hằng tháng/quý.\n- Tháng 12/2027: Tổng kết năm.", "- Chủ trì: Giám đốc Trung tâm.\n- Phối hợp: Phó Giám đốc; HC-GV; Toàn thể nhân sự Trung tâm."], "short": "Đối chiếu KPI với minh chứng; đánh giá tồn tại, rủi ro; lập kế hoạch 2028."}, {"id": 6, "group": 1, "c": ["6. Phát triển đào tạo Tiếng Anh thiếu nhi, thiếu niên và giao tiếp", "- Doanh thu Tiếng Anh thiếu nhi/thiếu niên đạt 750 triệu đồng.\n- Doanh thu Tiếng Anh giao tiếp đạt 180 triệu đồng (tối thiểu 08 lớp).\n- Tỷ lệ học viên thiếu nhi tái đăng ký đạt ≥ 75%.", "- Rà soát chương trình đào tạo, lộ trình học tập, sĩ số lớp và hệ thống học liệu; đẩy mạnh phát triển phân khúc Tiếng Anh thiếu niên.\n- Bố trí lịch học Tiếng Anh thiếu nhi vào cuối tuần và Tiếng Anh giao tiếp vào các ngày trong tuần; theo dõi, đánh giá hiệu quả vận hành của từng lớp.", "- Triển khai từ tháng 01/2027.\n- Rà soát, đánh giá theo quý.", "- Chủ trì: Phó Giám đốc Trung tâm.\n- Phối hợp: Nguyễn Thảo Nguyên (thiếu nhi); Vương Gia Phú (thiếu niên); Đặng Thị Triệu Vy (giao tiếp); HC-GV; TV-CS & TT; GV được phân công."], "short": "Rà soát chương trình, sĩ số, học liệu; thiếu nhi học cuối tuần, giao tiếp học trong tuần."}, {"id": 7, "group": 1, "c": ["7. Phát triển đào tạo VSTEP liên kết", "- Tổ chức 05 lớp với quy mô 100 lượt học viên.\n- Doanh thu ghi nhận đạt mục tiêu 120 triệu đồng.", "- Xây dựng lộ trình ôn tập nền tảng kết hợp luyện đề chuyên sâu; tổ chức kiểm tra đánh giá năng lực đầu vào và thi thử đủ 04 kỹ năng.\n- Rà soát chặt chẽ hợp đồng liên kết, tỷ lệ phân chia nguồn thu, khoản thu hộ và chi phí; đảm bảo hạch toán đúng phần doanh thu thực tế của Trung tâm.\n- Cân đối quy mô lớp theo phần doanh thu được ghi nhận và điều kiện hợp đồng liên kết.", "- Triển khai từ tháng 01/2027.\n- Đánh giá định kỳ hằng quý.", "- Chủ trì: Giám đốc (liên kết, tài chính) \n- Phối hợp: Phó Giám đốc; Vương Gia Phú (chuyên môn VSTEP); HC-GV; TV-CS & TT; Phòng Tài chính - Kế toán; đối tác."], "short": "Ôn nền tảng, luyện đề, thi thử 04 kỹ năng; rà soát hợp đồng và doanh thu liên kết."}, {"id": 8, "group": 1, "c": ["8. Phát triển đào tạo IELTS", "- Tổ chức với quy mô 40 lượt học viên.\n- Doanh thu đạt 120 triệu đồng.", "- Xây dựng lộ trình đào tạo từ giai đoạn nền tảng (Foundation) đến luyện thi chuyên sâu; tổ chức kiểm tra đầu vào và đánh giá định kỳ 04 kỹ năng; bố trí đội ngũ giảng viên đáp ứng chuẩn năng lực.", "- Quý I/2027: Tuyển sinh và khai giảng.\n- Quý II–IV/2027: Mở rộng quy mô.", "- Chủ trì: Đặng Minh Khãi (chuyên môn) .\n- Phối hợp: Phó Giám đốc; HC-GV; TV-CS & TT; GV IELTS."], "short": "Lộ trình Foundation đến luyện thi; kiểm tra đầu vào, đánh giá 04 kỹ năng, bố trí GV."}, {"id": 9, "group": 1, "c": ["9. Phát triển học liệu và đào tạo Tiếng Trung và IELTS", "- Hoàn thiện 01 danh mục giáo trình Tiếng Trung và IELTS; tối thiểu 01 sản phẩm chuyên môn/học kỳ cho Tiếng Trung hoặc IELTS theo PCNV.\n- Tổ chức ≥ 04 lớp, doanh thu đạt 80 triệu đồng.", "- Rà soát phiên bản, số lượng và tính phù hợp của giáo trình hiện hành; biên soạn module giao tiếp và hệ thống bài tập bổ trợ; trình Phó Giám đốc nghiệm thu và lưu trữ bản chuẩn để tái sử dụng.", "- Hoàn thiện học liệu trước khai giảng; nghiệm thu theo mỗi học kỳ.", "- Chủ trì: Đặng Minh Khải.\n- Phối hợp: Phó Giám đốc;  HC-GV; TV-CS & TT; GV Tiếng Trung và IELTS."], "short": "Rà soát giáo trình; biên soạn module giao tiếp và bài tập; nghiệm thu, lưu bản chuẩn."}, {"id": 10, "group": 1, "c": ["10. Phát triển đào tạo Tin học", "- Tổ chức 10 lớp; doanh thu đạt 200 triệu đồng (không bao gồm các lớp thuộc nhóm Chuyển đổi số và chuyển giao khoa học công nghệ).\n- Xây dựng tối thiểu 02 module Tin học ứng dụng.", "- Triển khai các khóa Tin học văn phòng, lập trình, ứng dụng trí tuệ nhân tạo (AI) và năng lực số theo nhu cầu thực tế; rà soát điều kiện phòng máy, học liệu và thủ tục mở lớp; phối hợp hỗ trợ tổ chức thi Tin học theo đúng thẩm quyền.\n- Phối hợp xây dựng nội dung đào tạo kỹ năng số, AI và ứng dụng công nghệ cho hộ kinh doanh, doanh nghiệp và cơ quan nhà nước theo nhu cầu chuyển giao.", "- Tháng 01/2027: Triển khai.\n- Quý II–IV/2027: Mở rộng đào tạo.", "- Chủ trì: Đặng Việt Duy; Nguyễn Ngọc Thưng\n- Phối hợp: Giám đốc; HC-GV; TV-CS & TT; TT Tin học và Ngoại ngữ BDU."], "short": "Đào tạo tin học văn phòng, lập trình, AI, năng lực số; rà soát phòng máy, học liệu, thủ tục; hỗ trợ khảo thí."}, {"id": 11, "group": 1, "c": ["11. Phát triển chương trình STEM thiếu nhi", "- Xây dựng khung chương trình; mở 02 lớp thí điểm.\n- Tổ chức ≥ 04 lớp/năm (bao gồm lớp thí điểm) với ≥ 40 lượt đăng ký.", "- Khảo sát nhu cầu phụ huynh; thiết kế chương trình dạy tiếng Anh STEM theo định hướng dự án, lập trình trực quan và mô hình kỹ thuật phù hợp lứa tuổi.\n- Kiểm tra tiêu chuẩn an toàn, học liệu, năng lực giảng viên và dự toán chi phí; thực hiện thẩm định trước khi mở lớp; tổ chức học vào cuối tuần và đánh giá kết quả thí điểm trước khi nhân rộng.\n- Chỉ mở rộng khi kết quả thí điểm và dự toán chi phí đáp ứng yêu cầu.", "- Tháng 01/2027: Khảo sát.\n- Tháng 02–03/2027: Xây dựng chương trình giảng dạy.\n- Quý II–IV/2027: Mở rộng.", "- Chủ trì: Phó Giám đốc.\n- Phối hợp: Nguyễn Thảo Nguyên; GV phụ trách giảng dạy; HC-GV; TV-CS & TT."], "short": "Khảo sát phụ huynh; thiết kế STEM theo dự án; thẩm định an toàn, học liệu, GV và chi phí trước mở rộng."}, {"id": 12, "group": 1, "c": ["12. Kiểm soát giờ giảng của Giảng viên nước ngoài (GVNN)", "- 100% giờ giảng thực tế có đầy đủ minh chứng, được đối chiếu và xác nhận trước khi thanh toán.", "- Đối chiếu chéo giữa thời khóa biểu, nhật ký giảng dạy của GVNN, phiếu xác nhận của Trợ giảng và dữ liệu của Bộ phận Giáo vụ; kiểm soát chặt chẽ các buổi nghỉ, dạy thay, dạy bù.\n- Phó Giám đốc trực tiếp kiểm tra, chốt bảng tổng hợp giờ giảng; HC-GV lưu trữ hồ sơ thanh quyết toán.", "- Theo dõi hằng buổi; chốt số liệu hằng tháng trước kỳ thanh toán.", "- Chủ trì: Phó Giám đốc.\n- Phối hợp: Đặng Thị Triệu Vy; HC-GV; GVNN; TG; Phòng Tài chính - Kế toán."], "short": "Đối chiếu thời khóa biểu, nhật ký GVNN, xác nhận trợ giảng và giáo vụ; chốt giờ, lưu hồ sơ."}, {"id": 13, "group": 2, "c": ["13. Chuẩn hóa công tác khảo thí và ngân hàng đề thi đối với các lớp tiếng Anh dịch vụ.", "- Ban hành 01 quy trình khảo thí chuẩn.\n- 100% đề thi được mã hóa và rà soát đáp án trước khi sử dụng.\n- Bàn giao hồ sơ chuyên môn trước kỳ thi tối thiểu 03 ngày.", "- Phân loại hệ thống đề thi, ma trận đề và đáp án; thiết lập cơ chế phân quyền truy cập bảo mật; tách bạch hồ sơ chuyên môn và hồ sơ hành chính.\n- Rà soát đầy đủ điều kiện tổ chức thi, cấp chứng chỉ hoặc liên kết khảo thí theo đúng quy định pháp lý.", "- Thực hiện theo từng kỳ thi; rà soát định kỳ hằng quý.", "- Chủ trì: Nguyễn Thảo Nguyên.\n- Phối hợp: Phó Giám đốc; HC-GV; GV phụ trách giảng dạy."], "short": "Chuẩn hóa đề, ma trận, đáp án; phân quyền bảo mật; rà soát điều kiện pháp lý."}, {"id": 14, "group": 2, "c": ["14. Theo dõi chuẩn đầu ra và chất lượng giảng dạy", "- Hoàn thành 04 báo cáo đánh giá chất lượng/năm.\n- 100% chương trình đào tạo có bộ tiêu chí theo dõi chuẩn đầu ra.\n- Thực hiện dự giờ đánh giá chất lượng giảng dạy tối thiểu 02 lần/giảng viên/năm (và đảm bảo mỗi khóa học có ít nhất 01 lượt dự giờ).", "- Tổng hợp và đối chiếu kết quả đánh giá đầu vào, quá trình và cuối khóa; phân tích tỷ lệ đạt chuẩn đầu ra và nhóm cần phụ đạo bổ sung.\n- Lập kế hoạch dự giờ định kỳ 02 lần/năm đối với từng giảng viên để đánh giá chất lượng giảng dạy, góp ý chuyên môn và giám sát công tác cải tiến phương pháp giảng dạy.", "- Tháng 01/2027: Lập lịch dự giờ cả năm.\n- Triển khai dự giờ 02 đợt/năm (6 tháng đầu năm và 6 tháng cuối năm), theo từng khóa học và tổng hợp báo cáo hằng quý.", "- Chủ trì: Phó Giám đốc\n- Phối hợp: Nguyễn Thảo Nguyên (tổng hợp, phân tích chuẩn đầu ra); GV đầu mối; HC-GV; TV-CS & TT."], "short": "Đối chiếu đánh giá đầu vào, quá trình, cuối khóa; phụ đạo và dự giờ cải tiến."}, {"id": 15, "group": 2, "c": ["15. Kiểm tra hồ sơ chuyên môn và khảo sát chất lượng đào tạo", "- 100% lớp học kết thúc trong kỳ được kiểm tra hồ sơ chuyên môn.\n- Tỷ lệ phản hồi khảo sát chất lượng đạt mục tiêu > 85% theo PCNV.", "- Xây dựng bảng kiểm (checklist) tiêu chuẩn; thực hiện cơ chế kiểm tra chéo (đảm bảo nguyên tắc giảng viên không tự kiểm tra lớp mình trực tiếp giảng dạy); triển khai khảo sát giữa khóa, cuối khóa và theo dõi khắc phục tồn tại.", "- Thực hiện giữa khóa, cuối khóa; báo cáo định kỳ hằng quý.", "- Chủ trì: Vương Gia Phú.\n- Phối hợp: Phó Giám đốc; HC-GV; TV-CS & TT; GV phụ trách lớp."], "short": "Xây dựng checklist, kiểm tra chéo; khảo sát giữa và cuối khóa, theo dõi khắc phục."}, {"id": 16, "group": 2, "c": ["16. Phát triển học liệu số và ứng dụng công nghệ", "- Hoàn thành toàn bộ các hạng mục học liệu số được giao trước tháng 05/2027.\n- Tổ chức nghiệm thu chất lượng theo từng quý.", "- Chuẩn hóa hệ thống bài giảng điện tử và ngân hàng bài tập thực hành trực tuyến; triển khai thử nghiệm các module Tin học và ứng dụng AI có kiểm soát; ban hành bộ tiêu chí nghiệm thu học liệu số.", "- Tháng 01–04/2027: Xây dựng và hoàn thiện.\n- Quý II–IV/2027: Vận hành và cập nhật.", "- Chủ trì: Đặng Việt Duy.\n- Phối hợp: Phó Giám đốc; HC-GV; GV phụ trách giảng dạy."], "short": "Chuẩn hóa bài giảng điện tử, bài tập trực tuyến; thử nghiệm module Tin học, AI; tiêu chí nghiệm thu."}, {"id": 17, "group": 3, "c": ["17. Chuyển đổi số và chuyển giao khoa học công nghệ tại xã, phường và cơ sở giáo dục", "- Tiếp cận 10 xã/phường; thiết lập 05 đầu mối hợp tác.\n- Tổ chức 04 lớp Tin học/năng lực số và 04 lớp ngoại ngữ thuộc chương trình hợp tác triển khai Chuyển đổi số và chuyển giao khoa học công nghệ.\n- Doanh thu nhóm Chuyển đổi số và chuyển giao khoa học công nghệ ghi nhận đạt 180 triệu đồng (không gồm VSTEP).\n- Trong 10 xã/phường tiếp cận, ghi nhận tối thiểu 05 nhu cầu CĐS có đầu mối xác nhận; không cộng thêm vào chỉ tiêu tiếp cận hiện có.", "- Khảo sát nhu cầu chuyển đổi số, chuyển giao khoa học công nghệ và bồi dưỡng của cán bộ, giáo viên, học sinh và người dân địa phương; xây dựng các gói đào tạo theo đơn đặt hàng.\n- Thẩm định chặt chẽ điều kiện tổ chức, hợp đồng liên kết, mức học phí, chi phí và thẩm quyền triển khai; tổ chức đánh giá chất lượng sau từng khóa học.\n- Lồng ghép khảo sát bài toán CĐS của cơ quan nhà nước; lập danh mục nhu cầu, chuyển Phòng NCKH & CĐS phối hợp phân tích và đề xuất giải pháp.", "- Quý I/2027: Khảo sát và kết nối.\n- Quý II–IV/2027: Triển khai đào tạo, chuyển đổi số và chuyển giao khoa học công nghệ.", "- Chủ trì: Giám đốc Trung tâm.\n- Phối hợp: Đặng Việt Duy (Chuyên môn);  HC-GV; TV-CS & TT; Phòng NCKH & CĐS; Phòng QHDN & HTQT; Đối tác triển khai chuyển đổi số và chuyển giao khoa học công nghệ tại địa phương."], "short": "Khảo sát nhu cầu chuyển đổi số và chuyển giao khoa học công nghệ; xây dựng gói đào tạo đặt hàng; thẩm định điều kiện, hợp đồng; phối hợp đề xuất giải pháp."}, {"id": 18, "group": 3, "c": ["18. Khảo thí UDCNTT Cơ bản/ Nâng cao, và dịch vụ đào tạo khác", "- Doanh thu ghi nhận đạt 90 triệu đồng.\n- 100% hồ sơ khảo thí đảm bảo đúng quy định hiện hành.", "- Khảo sát nhu cầu thực tế; trực tiếp tổ chức hoặc liên kết tổ chức các kỳ thi đánh giá năng lực theo đúng thẩm quyền.\n- Phân định rõ lệ phí thu hộ và doanh thu dịch vụ; đảm bảo không hạch toán trùng lặp với các dòng sản phẩm đào tạo khác.", "- Thực hiện theo lịch từng kỳ thi; đối chiếu số liệu hằng tháng.", "- Chủ trì: Giám đốc Trung tâm.\n- Phối hợp: Nguyễn Ngọc Thưng; Đặng Việt Duy; Huỳnh Phương Thúy; Phòng Tài chính - Kế toán; TT Tin học và Ngoại ngữ BDU."], "short": "Khảo sát nhu cầu, tổ chức hoặc liên kết thi đúng thẩm quyền; phân định thu hộ và doanh thu."}, {"id": 19, "group": 4, "c": ["19. Công tác tuyển sinh và chăm sóc học viên", "- Đạt ≥ 450 lượt đăng ký có đóng học phí toàn Trung tâm.\n- Tỷ lệ tái đăng ký đạt ≥ 70% trong nhóm học viên đủ điều kiện.\n- 100% dữ liệu khách hàng tiềm năng (lead) được cập nhật trạng thái xử lý.", "- Giao chỉ tiêu tuyển sinh cá nhân theo PCNV: Giám đốc: 100; Phó Giám đốc: 50; HC-GV: 50; TV-CS & TT: 100; mỗi Giảng viên cơ hữu (GVCH): 50 học viên/năm học (đảm bảo nguyên tắc không cộng trùng chỉ tiêu quản lý và đóng góp trực tiếp).\n- Quản lý đồng bộ bằng mã học viên và mã khóa học; duy trì lịch học linh hoạt cuối tuần và trong tuần.\n- Đối chiếu chỉ tiêu lượt đăng ký với học phí, cơ cấu chương trình và doanh thu ghi nhận; rà soát trong tháng 01/2027.\n- Mỗi học viên nhập học thực tế chỉ ghi nhận một lần vào tổng tuyển sinh; theo dõi riêng lượt đăng ký khóa học.", "- Tháng 01/2027: Giao KPI.\n- Thực hiện theo tháng/quý; tổng kết vào tháng 12/2027.", "- Chủ trì: Huỳnh Phương Thúy.\n- Phối hợp: Giám đốc Trung tâm; Phó Giám đốc; HC-GV; GVCH; TG/CTV."], "short": "Giao KPI cá nhân; quản lý mã học viên, mã khóa học, trạng thái lead; tránh cộng trùng."}, {"id": 20, "group": 4, "c": ["20. Nâng cao nhận diện thương hiệu E-Sky", "- Thực hiện ≥ 06 buổi phát sóng trực tiếp (livestream).\n- Sản xuất ≥ 48 ấn phẩm/nội dung chuyên môn/năm.\n- Tăng 30% lượt tiếp cận truyền thông so với năm 2026.\n- Tối thiểu 06 nội dung truyền thông về CĐS và chuyển giao KHCN trong tổng số 48 nội dung/năm.", "- Chuẩn hóa bộ nhận diện thương hiệu thống nhất theo quy định của Phân hiệu; đẩy mạnh truyền thông thành tích học viên, tiến bộ học tập, đội ngũ giảng viên và các hoạt động STEM/VSTEP.\n- Đo lường hiệu quả từng kênh khách hàng và chi phí chuyển đổi; thực hiện nghiêm quy định xin phép trước khi sử dụng hình ảnh trẻ em.\n- Phối hợp truyền thông các mô hình, kết quả triển khai và chương trình đào tạo số đã được duyệt; không công bố dữ liệu đối tác khi chưa được phép.", "- Tháng 01/2027: Triển khai.\n- Duy trì nội dung hằng tuần; đánh giá hằng quý.", "- Chủ trì: Huỳnh Phương Thúy.\n- Phối hợp: Giám đốc (phê duyệt); Phó Giám đốc (kiểm duyệt chuyên môn); Văn phòng Ban Giám đốc; Phòng NCKH & CĐS; Phòng QHDN & HTQT; Phòng Tuyển sinh."], "short": "Chuẩn hóa nhận diện; truyền thông thành tích, STEM/VSTEP, CĐS; đo hiệu quả, bảo vệ dữ liệu và hình ảnh trẻ em."}, {"id": 21, "group": 5, "c": ["21. Hoạt động ngoại khóa, phát triển chuyên môn và chăm sóc học viên", "- Tổ chức 18 hoạt động: 06 hoạt động chăm sóc học viên, 04 cuộc thi học thuật, 04 hội thảo chuyên đề (workshop), 04 hoạt động trải nghiệm cộng đồng.\n- 100% hoạt động có hồ sơ lưu trữ và báo cáo đánh giá.", "- Xây dựng lịch hoạt động cả năm với các sự kiện trọng điểm: Tin học trẻ E-Sky, English Challenge, STEM Challenge và các hoạt động lễ hội.\n- Duy trì sinh hoạt ngoại khóa cho khối thiếu nhi vào cuối tuần và khối giao tiếp trong tuần; theo dõi phản hồi, nguồn tuyển sinh và hiệu quả chi phí.\n- Ưu tiên sử dụng nguồn lực tại chỗ; thực hiện trong dự toán được duyệt.", "- Tháng 01/2027: Phê duyệt kế hoạch năm.\n- Triển khai xuyên suốt năm 2027.", "- Chủ trì: Phó Giám đốc\n- Phối hợp: Đặng Thị Triệu Vy (chủ trì nội dung học thuật); HC-GV; TV-CS & TT; GV bộ môn; TG/CTV; Giám đốc (phê duyệt)."], "short": "Lập lịch sự kiện học thuật, trải nghiệm, lễ hội; theo dõi phản hồi, tuyển sinh và chi phí."}, {"id": 22, "group": 6, "c": ["22. Công tác hành chính, giáo vụ và quản lý dữ liệu tập trung", "- 100% hồ sơ mở lớp được hoàn thiện đầy đủ trước ngày khai giảng.\n- 100% trường hợp điều chỉnh lịch học được cập nhật vào nhật ký theo dõi.\n- Ban hành 01 danh mục quản lý hồ sơ và phân quyền dữ liệu.", "- Chuẩn hóa biểu mẫu hồ sơ lớp học, văn bản hành chính và nhật ký điều chỉnh; thực hiện mã hóa đồng bộ hồ sơ bản giấy và bản điện tử; thống nhất hệ thống dữ liệu báo cáo, cơ chế phân quyền truy cập và sao lưu định kỳ.", "- Tháng 01/2027: Đưa vào vận hành; cập nhật thường xuyên.", "- Chủ trì: Nguyễn Ngọc Thưng.\n- Phối hợp: Giám đốc Trung tâm; Phó Giám đốc; TV-CS & TT."], "short": "Chuẩn hóa biểu mẫu, nhật ký; đồng bộ hồ sơ giấy/điện tử, phân quyền và sao lưu."}, {"id": 23, "group": 6, "c": ["23. Quản lý cơ sở vật chất và trang thiết bị", "- Lập Biên bản kiểm kê tài sản đầu năm và cuối năm.\n- Thực hiện kiểm tra kỹ thuật định kỳ 02 tuần/lần.\n- 100% sự cố kỹ thuật được ghi nhận và theo dõi xử lý dứt điểm.", "- Bộ phận HC-GV quản lý sổ theo dõi tài sản, biên bản bàn giao và thủ tục đề xuất sửa chữa; Đặng Việt Duy kiểm tra định kỳ hệ thống máy tính, mạng, tivi, âm thanh, phần mềm; tham mưu đề xuất đầu tư bổ sung theo nhu cầu thực tế.", "- Kiểm kê đầu năm và cuối năm; kiểm tra kỹ thuật 02 tuần/lần.", "- Chủ trì: Nguyễn Ngọc Thưng (quản lý tài sản).\n- Phối hợp: Đặng Việt Duy (đầu mối kiểm tra kỹ thuật); Giám đốc; Phó Giám đốc; Phòng Hành chính – Tổng hợp; đơn vị kỹ thuật."], "short": "Quản lý tài sản, bàn giao, sửa chữa; kiểm tra máy tính, mạng, tivi, âm thanh và phần mềm."}, {"id": 24, "group": 6, "c": ["24. Triển khai chuyển đổi số và chuyển giao khoa học công nghệ", "- Phối hợp đánh giá hiện trạng tối thiểu 05 đơn vị có nhu cầu.\n- Đề xuất tối thiểu 03 phương án ứng dụng công cụ/nền tảng số; triển khai thí điểm tối thiểu 02 giải pháp được phê duyệt.\n- Tổ chức tối thiểu 02 buổi đào tạo, tập huấn/hướng dẫn sử dụng; lồng ghép vào chỉ tiêu đào tạo hoặc hoạt động hiện có nếu phù hợp.\n- 100% giải pháp do Trung tâm triển khai có hồ sơ bàn giao, hướng dẫn sử dụng và ghi nhận hỗ trợ sau chuyển giao.", "- Tiếp nhận, phân tích bài toán từ cơ quan nhà nước; phối hợp đánh giá hiện trạng công nghệ và năng lực số của doanh nghiệp.\n- Phối hợp Phòng NCKH & CĐS lựa chọn công cụ, nền tảng phù hợp; ưu tiên AI ứng dụng, quản lý bán hàng, quy trình nội bộ, marketing số và giáo dục số theo nhu cầu thực tế.\n- Chủ trì triển khai kỹ thuật trong phạm vi năng lực và phương án được duyệt; hướng dẫn sử dụng, tập huấn, bàn giao và hỗ trợ duy trì sau chuyển giao.\n- Phối hợp đánh giá hiệu quả, ghi nhận phản hồi và đề xuất nhân rộng; bảo đảm bảo mật dữ liệu, phân quyền và dự toán được duyệt.", "- Quý I: Khảo sát, lập danh mục nhu cầu.\n- Quý II: Đánh giá hiện trạng, đề xuất phương án.\n- Quý II–IV: Thí điểm, đào tạo, bàn giao và hỗ trợ.\n- Tháng 12/2027: Tổng hợp kết quả.", "- Chủ trì: Giám đốc Trung tâm.\n- Đầu mối thực hiện kỹ thuật: Đặng Việt Duy; Phó Giám đốc;\n- Phối hợp: Phòng NCKH & CĐS (chủ trì nghiên cứu, xây dựng giải pháp); Phòng QHDN & HTQT; Phòng Tuyển sinh; HC-GV; TV-CS & TT; đơn vị tiếp nhận."], "short": "Tiếp nhận bài toán; phối hợp chọn giải pháp số, thí điểm, tập huấn, bàn giao, hỗ trợ và đánh giá hiệu quả."}], "proposals": ["1. Kính đề nghị Ban Giám đốc Phân hiệu xem xét, phê duyệt chỉ tiêu doanh thu năm 2027 của Trung tâm là 1,8 tỷ đồng (tăng 12,5% so với năm 2026), cùng dự toán ngân sách hoạt động và cơ chế đánh giá KPI; đồng thời chỉ đạo Bộ phận Tài chính - Phòng Tài chính - Kế toán thống nhất nguyên tắc hạch toán, ghi nhận doanh thu các chương trình liên kết ngay trong tháng 01/2027.", "2. Kính đề nghị Ban Giám đốc Phân hiệu phê duyệt chủ trương triển khai thí điểm chương trình STEM thiếu nhi, hỗ trợ nguồn lực bồi dưỡng đội ngũ giảng viên, trang bị thiết bị đảm bảo an toàn và ban hành khung mức thu học phí; tiếp tục quan tâm hỗ trợ công tác truyền thông thương hiệu, phát triển đào tạo VSTEP, mở rộng hoạt động chuyển đổi số và chuyển giao khoa học công nghệ tại địa phương (Trung tâm cam kết chỉ tổ chức triển khai các chương trình mới sau khi đáp ứng đầy đủ các điều kiện về chuyên môn, tài chính, pháp lý và thẩm quyền theo quy định).", "3. Kính đề nghị Ban Giám đốc Phân hiệu thống nhất cơ chế phối hợp, phân công nguồn lực và phê duyệt dự toán triển khai CĐS, chuyển giao KHCN; xác định rõ trách nhiệm chuyên môn, kỹ thuật, bàn giao, hỗ trợ sau chuyển giao và nguyên tắc ghi nhận doanh thu (nếu có)."]};
-    const $=id=>document.getElementById(id);
-    const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-    const lines=s=>s.split('\n').filter(x=>x.trim()).map(x=>'<p class="line">'+esc(x)+'</p>').join('');
-    const norm=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/đ/g,'d');
-    let full=true;
-    D.groups.forEach((g,i)=>$('group').add(new Option(g,i)));
-    const owner=r=>(r.c[4].split('\n')[0]||'').replace(/^- Chủ trì:\s*/,'').trim().replace(/\.$/,'');
-    [...new Set(D.rows.map(owner))].sort((a,b)=>a.localeCompare(b,'vi')).forEach(x=>$('owner').add(new Option(x,x)));
-    const labels=['Nhiệm vụ / Mục tiêu','Chỉ tiêu / KPI','Giải pháp','Thời gian','Chủ trì, phối hợp'];
+    let currentSlide = 0;
+    const wrappers = document.querySelectorAll('.slide-wrapper');
+    const slides = document.querySelectorAll('.slide-container');
+    const totalSlides = slides.length;
+    let isOverview = false;
 
-    function render(){
-      let prev=-1,n=0;
-      const q=norm($('search').value.trim()),g=$('group').value,o=$('owner').value;
-      let out='';
-      for(const r of D.rows){
-        if((g!==''&&r.group!==Number(g))||(o&&owner(r)!==o)||(q&&!norm(r.c.join(' ')).includes(q))) continue;
-        n++;
-        if(prev!==r.group){
-          out+='<tr class="group"><td colspan="5">'+esc(D.groups[r.group])+'</td></tr>';
-          prev=r.group;
+    document.getElementById('totalSlidesNum').textContent = totalSlides;
+
+    // Tự động co giãn slide 1280x720 vừa khít với khung hình mọi thiết bị
+    function scaleSlides() {
+      wrappers.forEach((wrapper, idx) => {
+        const slide = slides[idx];
+        const scale = wrapper.clientWidth / 1280;
+        slide.style.transform = `scale(${scale})`;
+      });
+    }
+
+    function showSlide(index) {
+      if (isOverview) return;
+      if (index < 0) index = 0;
+      if (index >= totalSlides) index = totalSlides - 1;
+      currentSlide = index;
+
+      wrappers.forEach((w, i) => {
+        if (i === currentSlide) {
+          w.style.display = 'block';
+          slides[i].classList.add('active');
+        } else {
+          w.style.display = 'none';
+          slides[i].classList.remove('active');
         }
-        out+='<tr>'+r.c.map((v,i)=>'<td data-label="'+labels[i]+'" class="'+(i===0?'task':i===1?'kpi':'')+'">'+(i===2&&!full?lines(r.short)+'<details><summary>Chi tiết giải pháp</summary>'+lines(v)+'</details>':lines(v))+'</td>').join('')+'</tr>';
+      });
+
+      document.getElementById('currentSlideNum').textContent = currentSlide + 1;
+      document.getElementById('prevBtn').style.opacity = currentSlide === 0 ? '0.4' : '1';
+      document.getElementById('nextBtn').style.opacity = currentSlide === totalSlides - 1 ? '0.4' : '1';
+      scaleSlides();
+    }
+
+    function changeSlide(step) {
+      if (isOverview) {
+        toggleOverview();
       }
-      $('body').innerHTML=out||'<tr><td colspan="5">Không tìm thấy nhiệm vụ phù hợp.</td></tr>';
-      $('count').textContent='Hiển thị '+n+'/24 nhiệm vụ';
+      showSlide(currentSlide + step);
     }
 
-    ['search','group','owner'].forEach(id=>$(id).addEventListener(id==='search'?'input':'change',render));
-    $('mode').onclick=()=>{full=!full;$('mode').textContent=full?'Xem tóm tắt giải pháp':'Xem đầy đủ giải pháp';render()};
-    $('reset').onclick=()=>{$('search').value=$('group').value=$('owner').value='';render()};
-    $('proposals').innerHTML=D.proposals.map(x=>'<div class="proposal">'+lines(x)+'</div>').join('');
+    function toggleOverview() {
+      isOverview = !isOverview;
+      document.body.classList.toggle('overview-mode', isOverview);
+      const btn = document.getElementById('overviewBtn');
 
-    function bars(id,arr,max){
-      $(id).innerHTML=arr.map(([name,v])=>`<div class="metric"><div class="top"><div class="name">${esc(name)}</div><div class="num">${v} triệu</div></div><div class="bar"><i style="width:${(v/max)*100}%"></i></div></div>`).join('');
+      if (isOverview) {
+        wrappers.forEach((w, i) => {
+          w.style.display = 'block';
+          slides[i].classList.add('active');
+        });
+        btn.innerHTML = '<i class="fa-solid fa-desktop text-orange-400"></i><span class="hidden sm:inline">Xem từng slide</span>';
+      } else {
+        btn.innerHTML = '<i class="fa-solid fa-table-cells-large text-orange-400"></i><span class="hidden sm:inline">Tất cả slide</span>';
+        showSlide(currentSlide);
+      }
+      scaleSlides();
     }
-    bars('revenue',[
-      ['Tiếng Anh thiếu nhi/thiếu niên',830],['Tiếng Anh giao tiếp',180],['Tin học',200],['VSTEP liên kết',120],['IELTS',120],['Chuyển đổi số và chuyển giao khoa học công nghệ',180],['Tiếng Trung',80],['Khảo thí và dịch vụ khác',90]
-    ],830);
-    bars('quarters',[['Quý I',360],['Quý II',450],['Quý III',540],['Quý IV',450]],540);
-    render();
-    let printState;
-    window.addEventListener('beforeprint',()=>{printState=full;full=true;render();});
-    window.addEventListener('afterprint',()=>{if(printState!==undefined){full=printState;render();}});
+
+    function toggleFullScreen() {
+      if (!document.fullscreenElement) {
+        document.documentElement.requestFullscreen().catch(() => {});
+      } else {
+        if (document.exitFullscreen) {
+          document.exitFullscreen();
+        }
+      }
+    }
+
+    // Điều khiển bằng bàn phím (không chặn khi đang gõ sửa chữ)
+    document.addEventListener('keydown', (e) => {
+      if (document.activeElement && document.activeElement.isContentEditable) return;
+      if (e.key === 'ArrowRight' || e.key === ' ') {
+        e.preventDefault();
+        changeSlide(1);
+      } else if (e.key === 'ArrowLeft') {
+        e.preventDefault();
+        changeSlide(-1);
+      }
+    });
+
+    window.addEventListener('resize', scaleSlides);
+    window.addEventListener('load', () => {
+      showSlide(0);
+      scaleSlides();
+    });
   </script>
-</body>
-</html>
+
+</body></html>
